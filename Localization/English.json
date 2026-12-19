@@ -1,0 +1,236 @@
+ {
+  "CraterGenerators": "The Generators",
+
+  "RadiationDetected": "Radiation Detected!",
+
+
+  "EncyPath_PersonalReports": "Personal Reports",
+
+  "EncyPath_DownloadedData/PersonnelReports": "Personnel Reports",
+
+  "Ency_PersonalReport": "Personal Report",
+  "EncyDesc_PersonalReport": "<color=#FFFFFF><size=22>«Own Report»</size></color>\n\n<size=18>«Only a blind person wouldn’t be able to see the large island and the tower, which is clearly not of human origin. We’ll definitely have to row over there.»</size>\n<size=18>«Oh, hold on, what's that?</size>",
+  
+  "Ency_PersonalReport2": "PDA Report",
+  "EncyDesc_PersonalReport2": "<color=#FFFFFF><size=22>Generators Entrance Report</size></color>\n\n<size=18>The scanners managed to locate the entrance to the aliens’ base; it wasn’t all that difficult, as for some reason constant SOS signals are being transmitted from there. The location is also specified as ‘Entrance to the Generators’ – or, to be more precise, to Laboratory X0. On behalf of Alterra, your objective is to go and reconnoitre this location.</size>",
+  
+  "Ency_SCLEncyInfo": "Single Cell Landscape Info",
+  "EncyDesc_SCLEncyInfo": "<color=#FF0000><size=22>Single Cell Landscape scan results</size></color>\n\n<size=18>A scan of the Single-Cell Landscape biome has revealed that this area is a single, continuous mass of biomass, in which the corpses of creatures are visible in places; it is unknown how they came to be here, and not a single creature (apart from the Ghost Leviathan) inhabits the vicinity within any significant distance of this location. There are unknown single-celled bacteria in the water.\n\n\nIt is highly likely that the massive tentacles located within the biome are precisely what is required for the biomass to proliferate; creatures unlucky enough to be caught by the biome’s tentacles are destined simply to become a black, slimy liquid.\n\nThe danger to humans is most likely the same as for other creatures on the planet; it is not known what effect the bacteria floating in the water at this location have on the human body.\n\n\nIt is strongly advised not to remain in this location for long periods, as the effects on humans are not fully understood.</size>",
+  
+  "Ency_SCLGeneratorsEncyInfo": "Single Cell Landscape Info Near The Generators",
+  "EncyDesc_SCLGeneratorsEncyInfo": "<color=#FF0000><size=22>Results of the Single Cell Landscape scan near the Generators</size></color>\n\n<size=18>Unlike the Single-Cell Landscape area beneath CNPP Island, not even the corpses of creatures are visible here.\n\n\nThere is a single, titanic tentacle within this biome; it is even visible on the surface. Throughout this part of the Single-Cell Landscape biome, there are force fields in the shape of cubes and circles; their purpose is unknown. It is known that the original entrance to the complex has been almost completely destroyed; it is possible that this biome itself is the result of that destruction. Furthermore, the liquid in this biome can easily seep through even the tiniest crack; what you do with this information is up to you.\n\nAs in the Unicellular Landscape beneath CNPP Island, unicellular bacteria are found everywhere here, with an unknown effect on the body.\n\n\nA word of advice from Alterra:\nIt’s best not to touch the surface; whilst you won’t drown in this black sludge, it’s not known what the consequences might be.</size>",
+  
+  "Ency_GeneratorsLimanskInfo": "Info About One Of The ‘Generators’ Complex Reactors Room.",
+  "EncyDesc_GeneratorsLimanskInfo": "<color=#FF0000><size=22>The results of a scan of the room housing one of the reactors at the ‘Generators’ complex.</size></color>\n\n<size=18>This room is some sort of hybrid of the Precursor structures and the buildings of the Soviet town of Limansk.\n\nWhat’s also strange is that this is the second such occurrence in this town, and both have taken the form of spatial anomalies. This time it’s even worse; we hope you’ve stocked up on first-aid kits, as the radiation levels in this place are off the scale – your lead suit won’t help you here. The alien reactor in the centre of the room is to blame; do not go near it.\n\n\nThe strangest thing is that this town never actually existed.</size>",
+  
+
+  "GeneratorsLog": "«Generators» entrance location detected. The location has been loaded onto the PDA.",
+
+  "GeneratorsEntranceSignalLabel": "Way to the «Generators»",
+
+  "LimanskLabSignalLabel": "Precursor Laboratory Location",
+  
+  "ColonelBaseSignalLabel": "«Aurora» Staff Directory",
+
+  "GensLimanskSignalLabel": "Exit From the District",
+  
+  "ColonelBaseLog": "«Aurora» Staff Directory detected. The location has been loaded onto the PDA.",
+
+  "LimanskLog": "The location of the aliens laboratory has been discovered. It's in your best interest to go check out this place - otherwise, why did you come here? The location has been uploaded to your PDA",
+
+  "ColonelBaseCloseLog": "It appears that the survivors base was surrounded by anomalous fields; they were doomed either way. An alien base was discovered nearby, but its exact location could not be determined due to interference.",
+
+  "ColonelBaseCaveCloseLog": "You are near the survivors base; the entrance must be somewhere nearby. A human structure has been detected above a cave, showing signs of Alterra technology; it is recommended that you explore the surrounding area.",
+
+  "CNPPUnit1Log": "You are approaching Reactor Hall No. 1 at the power station. <delay=1000><duration=4000>
+Radiation levels are rising; it appears that holes have formed in the reactor buildings due to a prolonged lack of supervision.",
+
+  "CNPPUnit2Log": "You are standing next to the second reactor at the nuclear power station.<delay=1000><duration=4000>
+ An accident had previously occurred in the turbine hall of this reactor, leading to the second refurbishment of the turbine hall of the second reactor; the first refurbishment took place following the accident at the fourth reactor at Chernobyl,<delay=1000><duration=4000>
+which led to the refurbishment of all RBMK-1000-type reactors.",
+
+  "CNPPUnit3Log": "Reactor No. 3 at the Chernobyl Nuclear Power Plant is nearby—the one closest to the infamous Reactor No. 4, or the “Sarcophagus,” as it’s also known.<delay=1000><duration=4000>
+The crater left by the destroyed reactor could literally be right outside your wall.",
+
+  "CNPPUnit4Log": "You're approaching the destroyed Reactor 4.<delay=1000><duration=4000>
+Radiation levels have increased 20-fold. You'd be better off going to the Aurora reactor without protection than coming here.",
+
+  "ConcreteForestLog": "An anomaly has been detected: ‘Concrete Forest'.<delay=800><duration=3500>
+This is an overgrown interior space at the CNPP, situated next to one of the entrances to the power station itself.",
+
+  "BrainBurnerPDALog": "You are approaching some unknown antennas.<delay=1000><duration=4000>
+Signals from Alterra technology have been detected;<delay=1000><duration=4000>
+there is extremely strong interference in this region, as well as an unknown form of radiation known as PSI.",
+
+  "GeneratorsSCLLog": "You are approaching the entrance to the Generators; the scan data indicates a high level of biomass activity.<delay=1000><duration=4000>
+The full scan results have been downloaded to your PDA.",
+
+  "SCLLogPDA": "The scan shows that you have entered the Single-Cell Landscape biome.<delay=1000><duration=4000>
+The full scan results are on your PDA.",
+
+  "GeneratorsEntranceCloseLog": "You are just an arm’s length away from the laboratory entrance.<delay=1000><duration=4000>
+On behalf of Alterra Corporation, I strongly urge you to go inside as soon as possible.",
+
+  "GeneratorsCorridorScanLog": "I’m starting to scan the corridors.<delay=1700><duration=4000>
+The scan is complete; proceed as you wish.<delay=1000><duration=4000>
+The scan data for this complex has been downloaded to your PDA.",
+
+  "GensPortalLog": "A portal has been discovered. Its destination is unknown.<delay=1000><duration=4000>
+Check it out.",
+
+  "GensX0LogPDA": "You are near the X0 laboratory.<delay=1000><duration=4000>
+A scan reveals that there are flasks nearby that are three times the size of a person; they are filled with a mysterious liquid containing several unknown metals.",
+
+  "GensX7LogPDA": "You are near the X7 laboratory; there is extraordinary electrical activity throughout the laboratory, particularly in ███████.",
+  
+  "PortalsMazeGensLog": "Ahead of you is a fork in the path made up of portals. In lesson 92578135 on survival in an unknown environment, entitled ‘Hints’.<delay=1000><duration=4000>
+There was a way to get out of a situation like this. Use it.",
+
+  "WrongPMazeWayLog": "Congratulations! You’ve chosen the wrong path, but don’t worry – you’re sure to get it right next time!",
+
+  "RightPMazeWay": "Congratulations! You’ve chosen the right path! In recognition of your contributions to the exploration of the complex, we’ve decided to write off 10 credits from your debt!",
+
+  "WayToTheTopLog": "You’re on your way to the top of the organisation; thanks to your achievements, you’ll be named Employee of the Second in 3, 2, 1.<delay=1000><duration=4000>
+You’re no longer Employee of the Second.",
+
+  "TopOfTheComplexLog": "Welcome to the top of the complex! Feel as though you're a guest of a hostile monster, but don't forget that you're at home.<delay=1000><duration=4000>
+Try to find any information here relating to the «Generators» project.",
+
+  "UnknownRoom": "A room of unknown purpose is right in front of you.",
+
+  "GensTeleportedSCL": "It seems you've been teleported to the complex in the Single-Cell Landscape.<delay=1000><duration=4000>
+You can return the same way through the portal, but don't forget to open the door.",
+
+  "LimanskGeneratorsEntranceLog": "The scan has revealed that the next room contains one of the reactor rooms belonging to the «Generators» complex.<delay=1000><duration=4000>
+The full scan data has been downloaded to your PDA.",
+
+  "DisableGeneratorsRoomLog": "The teleport you used has taken you to a previously unknown room in the X7 laboratory area.<delay=1000><duration=4000>
+There is a terminal here whose purpose is unknown; it’s best not to touch it.",
+
+  "DisableGeneratorsLog1": "",
+
+  "DisableGeneratorsLog2": "<delay=4000><duration=8000>
+An energy emission has occurred at the top of the complex.<delay=1000><duration=4000>
+Your current objective is to check the status of the installation at the top of the «Generators».",
+
+
+
+  "EncyPath_DownloadedData/AlterraResearch": "Alterra Researchers",
+
+  "Ency_CNPPSurvivorLog1": "The log of a survivor on the island part 1",
+  "EncyDesc_CNPPSurvivorLog1": "<color=#FFFFFF><size=20>A note from a survivor part 1.</size></color>\n\n<size=16>For God’s sake, what’s happened? What the hell’s going on with Aurora... What is this?\nHold on, that’s the Chernobyl Nuclear Power Plant! What the hell is it doing here? It blew up ages ago in the 20th century... Why is it in the middle of the ocean? What the hell is going on here? What’s that tower? Why can’t you see it from orbit?... We’ll have to get to the bottom of this.\nGuys, let’s pack up—we need to get going...\n\nNote: It seems the owner of this PDA was lucky not to be alone in the escape pod, though they were less fortunate regarding where they landed; in any case, they died under unknown circumstances.</size>",
+
+  "Ency_CNPPSurvivorLog2": "The log of a survivor on the island part 2",
+  "EncyDesc_CNPPSurvivorLog2": "<color=#FFFFFF><size=20>A note from a survivor part 2.</size></color>\n\n<size=16>It killed them, it grabbed them and, for fuck’s sake, killed them — that’s worse than being eaten by a fish, fuck. What was that, what is it? We’ve got to do something, we’ve got to do something... I’ll head to the station; there must be some sort of communications equipment there — old, but better than nothing. Why isn’t there a fucking signal here? The lads from the ‘Aurora’ have surely found a way to contact Alterra by now, I must try to do something... Swimming’s not an option, mate... May he rest in peace; he was nearly eaten by a giant blue fish, it was like some sort of fucking worm; I hope those creatures don’t show up again...</size>",
+
+  "Ency_CNPPSurvivorLog3": "The log of a survivor on the island part 3",
+  "EncyDesc_CNPPSurvivorLog3": "<color=#FFFFFF><size=20>A note from a survivor part 3.</size></color>\n\n<size=16>What’s that? A cave under the station? I hope it leads somewhere inside; I don’t want to stay out here a minute longer, I need to get moving... At least those worms won’t get me here... It’s just the instruments outside that are getting on my nerves; looks like Geiger counters... The suit should hold up; after all, there’s a radiation source nearby... And what are these spheres?\n\nWhose voice is that?</size>",
+
+  "Ency_CNPPSurvivorLog4": "The log of a survivor on the island part 4",
+  "EncyDesc_CNPPSurvivorLog4": "<color=#FFFFFF><size=20>A note from a survivor part 4.</size></color>\n\n<size=16>Oh...... Why am I coming here? I can hear him, I can hear him!!! I’m coming to your call!!! No, the radiation here is insane....... No, I’m coming to you, O Great Grantor of Wishes! I’m going to make a wish!!! No, what nonsense..... Mum? What are you doing here? It’s not safe here........ I’m answering the call, let me......... To the Monolith..........</size>",
+
+
+  
+  "EncyPath_DownloadedData/AlterraPersonnel": "Alterra Personnel",
+
+  "Ency_SracophagReport": "Alterra Personnel Report: Bob Togl",
+  "EncyDesc_SracophagReport": "<color=#FF0000><size=22>[PERSONNEL IMAGE UPDATED RECENTLY FROM LOCAL SCAN DATA]</size></color>\n\nIt appears that this Alterra employee was turned into a zombie by █████. It is not known whether he survived or died, but we have a photograph of him.\n\nDescription of the photograph:\nThe bandage on his face, which had previously covered his mouth, is torn in the area around his mouth. There are black hollows where his eyes have been gouged out, and scars all over his face. He is wearing trousers and a raincoat with bloodstains, and his half-gloves are also covered in blood.\nThis employee—apparently a former one—has clearly been ravaged by insane levels of radiation and by his own actions. Pray to God that he simply died.",
+    
+
+
+  "Ency_BrainBurnerLog": "Data from the PDA under «The Brain Burner»",
+  "EncyDesc_BrainBurnerLog": "<color=#FF0000><size=20>Entries by an unknown author near ‘The Brain Burner’.</size></color>\n\n<size=16>Guys, Kirill, I’ve swum out to the island – there are some sort of antennas here... Blimey, no signal, and I’m feeling a bit rough... I need to have a look around, right, my head’s spinning a bit... Hang in there, Kirill, I’ll sit here for a bit and then come back. I’m just... just really tired, so tired...</size>",
+
+  "Ency_AlterraSurvivorsBaseLog1": "Survivors Of The Aurora Base Part 1.",
+  "EncyDesc_AlterraSurvivorsBaseLog1": "<color=#FF0000><size=20>Data From PDA Found In The Survivors Of The Aurora Base Part 1.</size></color>\n\n<size=16>Artem: Colonel, are you really planning to go there? I don’t like the look of those towers on the edge of the island; I have a bad feeling about how this is all going to end.\nColonel Vyacheslav Khlebnikov: I don’t think they’d have kitted us out with these overalls for nothing. We need to check what’s there—what if there’s someone else on the island? We have to save them; they didn’t put me in charge of the Aurora’s security for nothing. If not us, then who?\nArtem: All right, as you say. Just understand that Kirill is getting worse and worse; we need to find a cure for the virus. What the hell is this? The aliens’ terminals said they’d managed to eliminate this infection... It’s the same fucking symptoms. Get looking for something that might theoretically help, Colonel. I’ll do everything I can too.\nColonel Vyacheslav Khlebnikov:  Hmm, what doesn’t kill us mutates and tries again... Do your best, Artem. I’m counting on you.</size>",
+
+  "Ency_AlterraSurvivorsBaseLog2": "Survivors Of The Aurora Base Part 2.",
+  "EncyDesc_AlterraSurvivorsBaseLog2": "<color=#FF0000><size=20>Data From PDA Found In The Survivors Of The Aurora Base Part 2.</size></color>\n\n<size=16>Artem: Colonel? I think I’ve got a signal — Kirill’s come round! He seems to be feeling a bit better, though his fever hasn’t quite gone down yet... I’ll hand over to him.\nColonel Vyacheslav Khlébnikov: Kirill, son, how are you?\nKirill: Dad, is that you? Where are you? What’s happened to me?\nColonel Vyacheslav Khlébnikov: Son, don’t worry, you’ve just fallen ill. But we’ll cure you; Artem has already given you some medicine, you should start feeling better.\nKirill: Father, I feel my time is running out, please come home... Where have you gone?\nColonel Vyacheslav Khlebnikov: I’ve gone to find a cure for you, son. It’s a miracle we managed to survive the crash of the Aurora, and we’ll definitely cure this illness, so don’t worry – everything will be all right. Your father will be back soon. \nKirill: All right, Dad. Come back soon.\nArtem: That’s it, Kirill. You’d better get some rest. Colonel, stay in touch at all times; Kirill mustn’t worry any more than he already has. And when you come back, don't forget the password, I changed it. Password: 1986. Over and out.</size>",
+
+  "Ency_AlterraSurvivorsBaseLog3": "Survivors Of The Aurora Base Part 3.",
+  "EncyDesc_AlterraSurvivorsBaseLog3": "<color=#FF0000><size=20>Data From PDA Found In The Survivors Of The Aurora Base Part 3.</size></color>\n\n<size=16>Artem: Colonel! Kirill... Kirill, it looks like...\nColonel Vyacheslav Khlébnikov: NO, don’t say that.... What? WHAT’S HAPPENED?\nArtem: He... He died, literally in my arms; the last thing he asked was, ‘Where... where’s Father?’... Fuck, I shouldn't have put that aerial up...\nColonel Vyacheslav Khlebnikov: ..... no...... I didn’t make it in time... Maybe he can still be saved? Maybe I can still find something in this godforsaken place; I’ll be back soon. Wait for me, and try to save Kirill, please... He’s the last one I have left...\nArtem: Colonel, I think I’m next. I’ve got the same symptoms Kirill had in the final stages of his illness... None of our methods helped; it was just a placebo effect.... Save yourselves, don’t come back here. We’re as good as dead... At least you must save yourselves.\nColonel Vyacheslav Khlobnikov: Artem... Don’t talk like that, for God’s sake, I’ll find the medicine... If only I can make it across first... Cough, cough... OVER AND OUT..</size>",
+
+  "Ency_AntennaLog": "Data From The PDA Under The Antenna.",
+  "EncyDesc_AntennaLog": "<color=#FF0000><size=20>Data from the PDA found under the antenna.</size></color>\n\n<size=16>Colonel Vyacheslav Khlebnikov: Kirill, give me a hand. Right, here we go. Artem, do you have a 20 mm spanner?\nArtem: Right, let me have a look... Yes, here it is.\nKirill: Why are we even putting this up? Isn’t the radio enough for communication? Why do we need this antenna?\nColonel Vyacheslav Khlebnikov: You see, those who went to that island with the Station before us have all simply vanished. Either there’s no signal there, or we’re trying to work out a second way out. Simple messaging just doesn’t work there... Or....\nArtem: It’s better to hope for the best, but not forget the worst. I’m almost certain that those antennas or towers on the coast are blocking the signal; I think this antenna should help us.\nColonel Vyacheslav Khlobnikov: I hope so, esteemed scientist, I hope so... I saw a couple of capsules crash there; we must help them. After all, if not us, then who?</size>",
+
+  "Ency_BobCorpseLog": "A Message for You.",
+  "EncyDesc_BobCorpseLog": "<color=#FFFFFF><size=20>....</size></color>\n\n<size=16>You, the madman wandering around this station, I know you’ll find that PDA and me along with it. You can’t stop the Monolith; we’ll raise it up the Monolith.... the Monolith.... You will die in agony, in the name of the Monolith; it has opened my eyes, and I see my true destiny.... \n\nMonolith.....</size>",
+  
+
+
+  "EncyPath_DownloadedData/PrecursorData": "Precursor Data",
+
+  "EncyPath_DownloadedData/PrecursorData/Complexes": "Complexes",
+
+
+  "Ency_PrecursorX0Terminal": "Precursor X0 Data Terminal",
+  "EncyDesc_PrecursorX0Terminal": "<color=#00ffccff><size=22>Precursor X0 Complex Logs - UNKNOWN</size></color>\n\n<size=18>«X years ago - deep water structures functioning normally. Single Cell Landscape biomass stable. Preparation of generators.»</size>\n\n<size=18>«X years ago - Generators activated. Anomaly activity detected in X1, X7, and X0; damage detected in the Noosphere. First emission.»</size>\n\n<size=18>«X years ago - The bodies of Precursors have been found in Lab X7; it appears their brains simply burned out, though the cause is still unknown.»</size>",
+  
+  "Ency_PrecursorX1Terminal": "The terminal in Limansk",
+  "EncyDesc_PrecursorX1Terminal": "<color=#ff0000><size=22>Log From One Of The Cables In The Precursor X1 Complex.</size></color>\n\n<size=18>«It appears the text is encrypted; here’s what was able to make out: X1: operations complete; extremely strong anomalous activity and PSI Radiation detected at X1.3; everyone evacuate the lab immediately; The following message could not be fully decrypted; approximate decryption: X1.3 is surrounded by fog; scouts are needed; anomalous activity and PSI Radiation is off the charts; all scouts must not forget to bring protective gear.»</size>\n\n<size=18>«X7: Attempt to connect to the Noosphere; partially successful.»</size>\n\n<size=18>«X0: Activation of the “New Generators”; it appears that the old generators were responsible for X1. The attempt to control the Noosphere exacerbated the situation, causing an emission that led to the emergence of a new island, where the anomalous activity was nearly as intense as on X1.3.»</size>",
+  
+  "Ency_PrecursorX7Terminal": "Precursor X7 Data Terminal",
+  "EncyDesc_PrecursorX7Terminal": "<color=#ff0000><size=22>Precursor X7 Complex Logs</size></color>\n\n<size=18>«Prior to X1.3: Completion of “Generator” construction, gradual decommissioning of X1.»</size>\n\n<size=18>«After X1.3: Automatic complete shutdown of the “Old Generators” within X1; construction of the “New Generators” is complete; only calibration and improvements to certain X0 components remain; communication with X1.3 is completely lost; upon approach, every Precursor dies, even with protection.»</size>\n\n<size=18>«Note: All evidence suggests that, unlike humans, Precursors are far more vulnerable to anomalous energy (or PSI), which leads to almost instantaneous death. This is illustrated by the example of X1.3.</size>",
+  
+  "Ency_PrecursorSCLOutpostTerminalLog1Part1": "The SCL Data Terminal Part 1",
+  "EncyDesc_PrecursorSCLOutpostTerminalLog1Part1": "<color=#FFFFFF><size=22>Precursor Outpost In Single Cell Landscape Log part 1</size></color>\n\n<size=18>«Outpost: Anomalous fields have appeared all around the Generators; we’ve already lost almost all of our. What the hell is going on in the lab? Why aren’t the communications working? Why aren’t the teleports working either? We’re hoping you’ll be able to fix whatever’s broken over there.»</size>\n\n<size=18>«X0: .....»</size>\n\n<size=18>«Outpost: X0! Where the hell are you all? We can’t hear you – is the hive mind down or something? We’re stuck in this bloody place – get back to us straight away!»</size>\n\n<size=18>«X0: .....»</size>",
+  
+  "Ency_PrecursorSCLOutpostTerminalLog1Part2": "The SCL Data Terminal Part 2",
+  "EncyDesc_PrecursorSCLOutpostTerminalLog1Part2": "<color=#FFFFFF><size=22>Precursor Outpost In Single Cell Landscape Log part 2</size></color>\n\n<size=18>«Outpost: X0.... Answer me! I’m all alone, I can’t hear a soul—don’t tell me you’re gone too.... No, not that—it can’t be.»</size>\n\n<size=18>«X0: .....»</size>\n\n<size=18>«Outpost: We... I see. I’ll try to make it to the Generators. We hope... I hope there’s someone else still alive there. I hope the anomalies are just blocking the signal...»</size>",
+
+  "Ency_KharaaLog": "The Database Terminal On The Sea Toptuns Route",
+  "EncyDesc_KharaaLog": "<color=#FFFFFF><size=22>Data from the terminal at the Kharaa Research Complex in the Path of the Sea Toptuns Route</size></color>\n\n<size=18>Development of the cure for Kharaa is complete; the Sea Emperor’s offspring are at large; Red Plague protocol is cancelled. All survivors are to proceed to the Main Isolation Complex; the teleport from the aquarium is open. Proceed to the device and enter the teleport to save time. Within the same aquarium, everyone will be cured of the infection.\nX time later. Construction of «Bunker X1» and «X0» has begun.</size>",
+
+  "Ency_GeneratorsComplexInfo": "Scan Results For The ‘Generators’ Complex",
+  "EncyDesc_GeneratorsComplexInfo": "<color=#FF0000><size=24>Scan results for the ‘Generators’ complex</size></color>\n\n\n<size=18>The mysterious Precursor complex, whose purpose remains unknown; the scan results revealed quite a lot; among the important findings, for example:\n█████ ██████████ ███████████████████████████████ ████████████████████████. Brief information about the complex:\nThere are two fully-equipped laboratories here – X0 and X7; information suggests that these laboratories contain ██████████████████████ ███████████;\nIt has not been possible to determine which is used for what; investigate the complex as thoroughly as possible.\n\n\nIt is known that the heart (or brain) of this complex is located at its summit.</size>",
+
+  "Ency_GeneratorsTopTerminal": "The Database Terminal On The Top Of Generators",
+  "EncyDesc_GeneratorsTopTerminal": "<color=#FF0000><size=24>Data from the terminal at the top of the ‘Generators’ complex</size></color>\n\n<size=20>The ‘Generators’ installation consists of five components:\nfour cells at the edges of the complex’s summit, distributing energy throughout the entire installation; the Generators themselves – the devices creating anomalies throughout the crater, and probably beyond its boundaries.\n\n\nThe approximate area of the entire anomaly zone is 30 kilometres in all directions from the Generators.\n\nAlthough this is the source of all the anomalous activity and ‘PSI Radiation’ (or Anomalous Energy), both are practically absent here.\n\n\n\n\nNo, no, no, no.... It can’t all end like this.\n\n\nThank you for playing!</size>",
+
+  "Ency_GeneratorsEntranceTerminal": "Database Terminal At The ‘Generators’ Entry Point",
+  "EncyDesc_GeneratorsEntranceTerminal": "<color=#FF0000><size=24>Data from the terminal at the entrance to the ‘Generators’ complex</size></color>\n\n<size=20>X years ago – Generators activated.\n\nX months ago – Breach of biomass levels in ‘Single-Cell Landscape’; agents are to immediately decommission the facility.\n\nX months ago – Facility decommissioning was not carried out; activation of the ‘Single Cell’ protocol.\n\nX weeks ago – ‘Single-Cell Landscape’ biomass has escaped beyond the complex; severe damage detected in the area around the complex entrance. All exits to the outside to be sealed off.... Closure failure; evacuate if possible.\n\nX minutes ago – An unknown vessel has been detected approaching the Complex; failure to activate the Complex defence protocol. All Agents are to proceed without delay to apprehend the intruder.</size>",
+
+  "Ency_SektorZeroWreckTerminal": "The Laboratory Database Terminal from “Sector Zero”",
+  "EncyDesc_SektorZeroWreckTerminal": "<color=#FF0000><size=24>Data from a terminal that was previously located at the alien base in “Sector Zero” on planet 4546B</size></color>\n\n<size=20>This terminal, like the rest of the complex in which it is located, was previously situated in “Sector Zero” of planet 4546B, according to the data stored within it.\n\nThe complex was previously engaged in research on the Kharaa virus at the planet’s north pole; there is also data on the location of an important specimen infected with this virus — the Frozen Leviathan.\n\nIt is very strange that this location suddenly appeared near the generators, since the anomalous zone is limited to 30 kilometers; apparently, this does not prevent the teleportation of objects located outside the zone’s boundaries into the zone itself.</size>",
+
+  "Ency_ServiceFloorTerminal": "The Laboratory Database Terminal from “Sector Zero”",
+  "EncyDesc_ServiceFloorTerminal": "<color=#FF0000><size=24>Data from a terminal that was previously located at the alien base in “Sector Zero” on planet 4546B</size></color>\n\n<size=20>Multiple collapses have been detected on the service level; alternative methods of movement within the level have been activated.\n\nEmergency portals have been opened; all personnel must immediately deactivate the facility. Door-opening error; agents require additional keys.\n\nAccess to intermediate floors has been lost; the main laboratories are contaminated with strong Anomalous Energy.\n\nRemaining staff are to assemble in the main rooms on your floors and await the repair of the complex’s systems.\nNote: based on the terminal’s data, it can be assumed that the terminal itself is located in one of these main rooms on each floor. As there was no one here, it can be assumed that the portals may teleport to random locations; this is confirmed by the portal that transported you to the floating anomalous debris above the complex.</size>",
+
+
+
+  "RadioactiveSinBadgeCGMT": "<color=#800000>Radioactive SIN Badge</color>",
+  "Tooltip_RadioactiveSinBadgeCGMT": "A black patch with orange sections and the word «SIN» written down the middle. Found in the reactor core of Power Unit 4 at the CNPP; it is unclear how it ended up there or who brought it there. The approximate radiation level emanating from it ranges from 1,200 to 1,700 sieverts per hour. Whatever the case, holding this patch in one’s hands instils an inexplicable sense of calm. Just how insidious this feeling is remains unknown.",
+  
+  "SinBadgeCGMT": "<color=#FF8C00>SIN Badge</color>",
+  "Tooltip_SinBadgeCGMT": "A patch featuring orange sections, a cross and a snake in the corners, with the word «SIN» written down the middle. Found inside the CNPP premises; it is unclear what it is doing there. Yet holding this patch in one’s hands instils an inexplicable sense of calm and peace.",
+  
+  "RadioactiveMonolithBadgeCGMT": "<color=#FF0000>Radioactive MONOLITH Badge</color>",
+  "Tooltip_RadioactiveMonolithBadgeCGMT": "A patch with a blue border and a human figure at its centre, on whose chest an open eye is depicted—likely symbolising the wearer’s insight—against a background of a glowing yellow object, which most likely represents the Monolith itself. The radiation level from this patch ranges from 1,600 to 2,100 sieverts per hour; this is the highest radiation level recorded within the Sarcophagus, and contact with this patch is STRONGLY discouraged.",
+  
+  "MonolithBadgeCGMT": "<color=#0000FF>MONOLITH Badge</color>",
+  "Tooltip_MonolithBadgeCGMT": "A patch with a blue border and a human figure at its centre, on whose chest an open eye is depicted—likely symbolising the wearer’s insight—against a background of a glowing yellow object, which most likely represents the Monolith itself. Despite the fact that it is merely a patch, holding it in one’s hands instils a strong sense of fear; it is unclear to what extent this feeling is well-founded.",
+
+  "WoDCGMT": "<color=#FF0000>Watchman of Doom Toy</color>",
+  "Tooltip_WoDCGMT": "Save me, captain. Let Boom Speak.",
+
+  "CitadelEP1CGMT": "A Damaged Citadel Toy",
+  "Tooltip_CitadelEP1CGMT": "A Citadel figurine from the popular 2004 and 2005 game *Half-Life 2*, judging by the top part of Citadel, its: Half-Life 2: Episode 1.",
+
+  "BetaCitadelCGMT": "A Beta Citadel Toy",
+  "Tooltip_BetaCitadelCGMT": "A model of the Citadel from the early development of *Half-Life 2* between 1999 and 2003.",
+
+  "OldPortalGun1CGMT": "Damaged Portal Gun Toy",
+  "Tooltip_OldPortalGun1CGMT": "A device that creates portals – the Portal Gun, from the game of the same name, *Portal*, or, to be more precise, the ‘Portal: Revolution’ mod. It’s just a replica with no actual technical functionality, but it can serve as a decorative piece for your base. Judging by its appearance, it seems someone has most likely tried either to destroy it or to take it away using their own methods.",
+  
+  "OldPortalGun2CGMT": "Yellow Portal Gun Toy",
+  "Tooltip_OldPortalGun2CGMT": "An Yellow-coloured Portal Gun toy from the popular Portal 2 mod, Portal: Stories Mel.",
+
+  "GaussCannonCGMT": "Gauss Cannon Replica",
+  "Tooltip_GaussCannonCGMT": "A replica of the Gauss Pushka from the Stalker - or, to be more precise, from the first three Stalker games. It features blue lighting on the barrel and a 1:1 recreation of the body.",
+
+  "BEARDetectorCGMT": "Detector «BEAR»",
+  "Tooltip_BEARDetectorCGMT": "A strange object of unknown purpose found in one of the rooms inside the Sarcophagus; judging by the look of it, it’s meant to be used to find certain things. Exactly what those things are remains unknown.",
+
+  "CNPPCGMT": "CNPP figurine",
+  "Tooltip_CNPPCGMT": "A model of the infamous nuclear power station – the Chernobyl Nuclear Power Station, or CNPP for short – known for the 1986 accident that turned Pripyat and the surrounding areas into an exclusion zone. The model is based on the power station as it was before the explosion; it depicts Power Unit 4 in its entirety, without the sarcophagus that was later built over it."
+}
