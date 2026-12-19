@@ -1,0 +1,339 @@
+{
+  "Entities": [
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "9b4b8639-eefb-46d0-aa02-c3e8958328cf",
+      "position": {
+        "x": -1566.92261,
+        "y": -1188.49109,
+        "z": -2046.06812
+      },
+      "rotation": {
+        "x": 0.731645465,
+        "y": 0.0,
+        "z": 0.03410087,
+        "w": 0.6808319
+      },
+      "scale": {
+        "x": 59.8125076,
+        "y": 43.8471146,
+        "z": 43.8471146
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "c81a171d-5b2e-469e-87ab-c6effa678d2b",
+      "position": {
+        "x": -1543.01465,
+        "y": -1187.83716,
+        "z": -1784.20081
+      },
+      "rotation": {
+        "x": 0.731645465,
+        "y": 0.0,
+        "z": 0.03410087,
+        "w": 0.6808319
+      },
+      "scale": {
+        "x": 59.81249,
+        "y": 43.8471146,
+        "z": 43.8471146
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "d29fa61b-f1b9-49b2-948a-cb0231baf180",
+      "position": {
+        "x": -1689.16846,
+        "y": -1187.68262,
+        "z": -1879.94
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 47.5044441,
+        "y": 47.5044441,
+        "z": 47.5044441
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "175fa196-a0e3-40fd-9caa-14df166f72b3",
+      "position": {
+        "x": -1689.16846,
+        "y": -1187.68262,
+        "z": -1926.54834
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 47.5044441,
+        "y": 47.5044441,
+        "z": 47.5044441
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "a8b75f6b-69b2-4b97-aca5-efe9e4e66894",
+      "position": {
+        "x": -1689.16846,
+        "y": -1191.59827,
+        "z": -1955.60608
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 47.5044441,
+        "y": 47.5044441,
+        "z": 47.5044441
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "d5752372-a660-414c-8446-50fd8a528e15",
+      "position": {
+        "x": -1693.41406,
+        "y": -1194.408,
+        "z": -1984.72485
+      },
+      "rotation": {
+        "x": -0.0154622858,
+        "y": 0.0,
+        "z": -0.7703107,
+        "w": 0.6374813
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_1_Opaque",
+      "id": "c8002472-58e6-4335-a60c-f981928ee918",
+      "position": {
+        "x": -1689.40112,
+        "y": -1184.40027,
+        "z": -1990.52063
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 26.7985382,
+        "y": 5.12367344,
+        "z": 16.6255627
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_1_Opaque",
+      "id": "354e47ad-e31a-4961-83bf-5323730c1df3",
+      "position": {
+        "x": -1666.0675,
+        "y": -1182.82129,
+        "z": -1990.42688
+      },
+      "rotation": {
+        "x": 0.9969731,
+        "y": 0.07198408,
+        "z": -0.00211554184,
+        "w": -0.0293000638
+      },
+      "scale": {
+        "x": 26.798542,
+        "y": 5.12367535,
+        "z": 16.6255589
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Bones_3_Opaque",
+      "id": "7def489b-60b2-43c3-ba41-601be11f2bfa",
+      "position": {
+        "x": -1649.30823,
+        "y": -1200.135,
+        "z": -2012.23035
+      },
+      "rotation": {
+        "x": -0.5945257,
+        "y": -0.486635417,
+        "z": -0.5124532,
+        "w": 0.383558333
+      },
+      "scale": {
+        "x": 3.87812448,
+        "y": 3.87812471,
+        "z": 3.87812448
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_3_Opaque",
+      "id": "11179a5a-bb64-4625-b083-526f20f3527d",
+      "position": {
+        "x": -1641.49292,
+        "y": -1210.07446,
+        "z": -2023.73291
+      },
+      "rotation": {
+        "x": 0.456510842,
+        "y": 0.337313056,
+        "z": -0.6348293,
+        "w": 0.5242228
+      },
+      "scale": {
+        "x": 13.5293789,
+        "y": 7.72655773,
+        "z": 13.529376
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_3_Opaque",
+      "id": "2876a5c9-cf21-48d4-bd3e-5f482d15d2c2",
+      "position": {
+        "x": -1638.38892,
+        "y": -1196.937,
+        "z": -2025.61292
+      },
+      "rotation": {
+        "x": 0.7496625,
+        "y": 0.6060035,
+        "z": 0.2222982,
+        "w": -0.146114171
+      },
+      "scale": {
+        "x": 13.52938,
+        "y": 7.72655725,
+        "z": 13.5293751
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_3_Opaque",
+      "id": "336eb171-6c94-4a83-823e-dc721a40959e",
+      "position": {
+        "x": -1634.60681,
+        "y": -1177.795,
+        "z": -2014.03235
+      },
+      "rotation": {
+        "x": 0.834098,
+        "y": 0.48323366,
+        "z": 0.197124943,
+        "w": -0.178627
+      },
+      "scale": {
+        "x": 13.52938,
+        "y": 7.726557,
+        "z": 13.5293732
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Spikes_3_Opaque",
+      "id": "277146a1-c50c-46a4-a3b5-bec637ce1d8e",
+      "position": {
+        "x": -1641.49292,
+        "y": -1210.07446,
+        "z": -2023.73291
+      },
+      "rotation": {
+        "x": 0.424343675,
+        "y": 0.6650801,
+        "z": -0.536742747,
+        "w": 0.299179167
+      },
+      "scale": {
+        "x": 13.5293789,
+        "y": 7.726558,
+        "z": 13.529376
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "WrongPortalMazeTeleport1BiomeVolume",
+      "id": "0e9e9ab9-1457-4700-9d7f-312129c9537e",
+      "position": {
+        "x": -2159.77222,
+        "y": 501.521851,
+        "z": -965.5744
+      },
+      "rotation": {
+        "x": -0.21643962,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.976296
+      },
+      "scale": {
+        "x": 190.610291,
+        "y": 190.610291,
+        "z": 190.610291
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "WrongPortalMazeTeleport2BiomeVolume",
+      "id": "53ebf780-dd3c-4a12-a6c9-bdc3ac66bb89",
+      "position": {
+        "x": -1519.31128,
+        "y": -515.323669,
+        "z": -1993.17444
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 112.20208,
+        "y": 112.20208,
+        "z": 112.20208
+      },
+      "cellLevel": 3,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

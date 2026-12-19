@@ -1,0 +1,97 @@
+{
+  "Entities": [
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "0c4b8e78-f704-46bc-829f-6da185c8d75d",
+      "position": {
+        "x": -1680.615,
+        "y": -1228.09558,
+        "z": -1989.711
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 152.6188,
+        "y": 152.6188,
+        "z": 152.6188
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "04261c44-e60d-4231-ab18-c2e77c791f3a",
+      "position": {
+        "x": -1591.82031,
+        "y": -1224.05115,
+        "z": -2027.81689
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 152.6188,
+        "y": 152.6188,
+        "z": 152.6188
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "6b871a20-d85b-4237-aa94-b8ce70512627",
+      "position": {
+        "x": -1621.33179,
+        "y": -1137.39148,
+        "z": -2066.31567
+      },
+      "rotation": {
+        "x": 0.7016066,
+        "y": 0.0,
+        "z": -0.01803616,
+        "w": 0.712336242
+      },
+      "scale": {
+        "x": 13.1701632,
+        "y": 13.1701632,
+        "z": 13.1701632
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "7bcf8ae6-218f-48a8-8be6-65c90d4e5b55",
+      "position": {
+        "x": -1609.23315,
+        "y": -1137.70264,
+        "z": -2066.622
+      },
+      "rotation": {
+        "x": 0.7016066,
+        "y": 0.0,
+        "z": -0.01803616,
+        "w": 0.712336242
+      },
+      "scale": {
+        "x": 13.1701632,
+        "y": 13.1701641,
+        "z": 13.1701641
+      },
+      "cellLevel": 3,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

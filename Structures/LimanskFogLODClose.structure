@@ -1,0 +1,1417 @@
+{
+  "Entities": [
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "b10adc93-7104-4304-8264-1307e2ccae9e",
+      "position": {
+        "x": 1473.6073,
+        "y": 279.9626,
+        "z": -650.6779
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "73697683-cb42-4a3a-ac18-fea5aa623b6f",
+      "position": {
+        "x": 1470.06812,
+        "y": 305.726166,
+        "z": -694.826965
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "c00f1634-a77e-4176-a68d-dbe7043d59de",
+      "position": {
+        "x": 1486.7804,
+        "y": 183.921875,
+        "z": -793.8169
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "a0a5fa47-b89a-4fd7-8bff-5f88068d22e7",
+      "position": {
+        "x": 1421.04639,
+        "y": 169.757767,
+        "z": -718.5752
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "f033fd13-f7d0-41ae-9e30-ea68a6324ffd",
+      "position": {
+        "x": 1409.50952,
+        "y": 170.032669,
+        "z": -590.9965
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "d4d036b0-0e83-4baa-a6c3-704041e9ea8a",
+      "position": {
+        "x": 1443.61792,
+        "y": 304.9912,
+        "z": -507.26062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "096db050-395d-4e66-bdac-52b9de6b6f59",
+      "position": {
+        "x": 1494.1864,
+        "y": 165.67482,
+        "z": -391.8461
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "725a7c8c-5c5a-43b4-8523-45f1a3196f09",
+      "position": {
+        "x": 1437.61255,
+        "y": 104.346809,
+        "z": -458.379883
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "1fea00d3-9ac9-4677-bc71-4c2738ecc55c",
+      "position": {
+        "x": 1362.84949,
+        "y": 45.3987923,
+        "z": -619.0957
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "ff823151-1593-4f3e-8cb7-aecc56e936a1",
+      "position": {
+        "x": 1390.20532,
+        "y": 39.259037,
+        "z": -519.970947
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "7e2b2b45-4502-4e97-b730-02b9d6a7d5e4",
+      "position": {
+        "x": 1453.766,
+        "y": 60.6974945,
+        "z": -822.5003
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "9e120898-f5c4-4ef0-af2d-5e1e6b2981d3",
+      "position": {
+        "x": 1527.65527,
+        "y": 350.345764,
+        "z": -848.4232
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "122fdc5a-9659-48c1-8dee-7e3bc5eca0e2",
+      "position": {
+        "x": 1515.61011,
+        "y": 447.621,
+        "z": -735.078369
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "f91659cd-ae23-446f-9b16-10ebc2669a96",
+      "position": {
+        "x": 1522.80811,
+        "y": 471.938232,
+        "z": -548.6718
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "cc566796-6813-43db-8100-31db5a84453b",
+      "position": {
+        "x": 1467.221,
+        "y": 459.110748,
+        "z": -412.4068
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "b21ced79-b9db-40ad-86c1-76fa17bb9ab3",
+      "position": {
+        "x": 1564.66,
+        "y": 355.92868,
+        "z": -367.311371
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "8e000a57-d2a9-4246-8967-26bf81f4434a",
+      "position": {
+        "x": 1647.1377,
+        "y": 213.1921,
+        "z": -326.436
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "b38d8ca6-19d1-4250-933a-34c52e92c149",
+      "position": {
+        "x": 1604.52429,
+        "y": 101.276054,
+        "z": -357.93277
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "0d5f87f6-7952-4992-abce-1b53e1695a77",
+      "position": {
+        "x": 1751.703,
+        "y": 134.585938,
+        "z": -382.54306
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "bf866293-c684-4217-8b60-3c766627404a",
+      "position": {
+        "x": 1701.25537,
+        "y": 71.016716,
+        "z": -412.377136
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "4166a76a-50a5-4381-be79-67a46640ad4e",
+      "position": {
+        "x": 1836.07288,
+        "y": 179.147446,
+        "z": -486.6666
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "1f1bb7d6-7479-4757-9ebc-a549f6b887b6",
+      "position": {
+        "x": 1745.19666,
+        "y": 322.950836,
+        "z": -352.459747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "84ecc1b3-861b-466f-a9b4-3821e2db78ec",
+      "position": {
+        "x": 1686.11279,
+        "y": 483.70993,
+        "z": -429.226685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "da3a66b3-a762-41e3-86fe-84814fa24959",
+      "position": {
+        "x": 1856.83594,
+        "y": 372.603241,
+        "z": -499.449646
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "c165dcc3-c7e4-4116-8ee0-ec400a206453",
+      "position": {
+        "x": 1735.96558,
+        "y": 530.733643,
+        "z": -588.057068
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "f41cb78d-51ca-47bd-80a3-a4822877011e",
+      "position": {
+        "x": 1608.2666,
+        "y": 541.7788,
+        "z": -702.266
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "11596b10-5e1e-46c4-b77c-464c51a9ac97",
+      "position": {
+        "x": 1505.10693,
+        "y": 381.040619,
+        "z": -624.1264
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "5c45f849-6d5d-4f70-82c9-a7e041d68cd7",
+      "position": {
+        "x": 1545.15369,
+        "y": 329.796448,
+        "z": -469.554718
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "cfa9fa0d-453b-4571-b4e4-4e563eb1e356",
+      "position": {
+        "x": 1447.51416,
+        "y": 313.3185,
+        "z": -588.1065
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "e5710e36-4e40-49f6-b546-51dc16b2b4f6",
+      "position": {
+        "x": 1464.90979,
+        "y": 248.778885,
+        "z": -444.218842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "34de99be-0329-4c75-891d-c9f2bf104772",
+      "position": {
+        "x": 1515.59143,
+        "y": 268.18985,
+        "z": -394.562927
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "44478773-cd32-4c0c-8d06-16ba3071cbee",
+      "position": {
+        "x": 1845.78174,
+        "y": 480.909943,
+        "z": -666.5244
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "55e4cbf3-a84d-4ee1-a854-870d1ab12c20",
+      "position": {
+        "x": 1928.96326,
+        "y": 300.543518,
+        "z": -631.212646
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "e5f09e64-26a3-4ce1-b7e4-4bd15ed3f0aa",
+      "position": {
+        "x": 1904.61926,
+        "y": 413.319183,
+        "z": -805.5223
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "7d217fa2-bc78-416d-8ee2-8396f9b6a412",
+      "position": {
+        "x": 1944.0896,
+        "y": 141.235123,
+        "z": -585.6146
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "a6b834df-c006-4265-ad23-0cff796ba74c",
+      "position": {
+        "x": 1915.88953,
+        "y": 73.61601,
+        "z": -528.189453
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "13250fe1-50a3-43aa-ae7b-c697c602ad14",
+      "position": {
+        "x": 1822.25842,
+        "y": 54.448597,
+        "z": -463.594
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "7cc346ed-4baa-4cf4-b2c0-7c22232a7c7b",
+      "position": {
+        "x": 1949.63428,
+        "y": 268.4392,
+        "z": -802.578735
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "eee718cb-7458-4597-930b-e201d771a149",
+      "position": {
+        "x": 1756.192,
+        "y": 456.4671,
+        "z": -712.712341
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "a6627a76-4da4-4bdb-a46c-59736e05c1f4",
+      "position": {
+        "x": 1849.10645,
+        "y": 391.733917,
+        "z": -610.0369
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "a10d0408-6b24-4373-9949-eb25f2ec4f6d",
+      "position": {
+        "x": 1648.85486,
+        "y": 439.012939,
+        "z": -536.1766
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "b58826f3-e14f-42f0-bba5-17859389d478",
+      "position": {
+        "x": 1698.324,
+        "y": 374.608978,
+        "z": -444.639343
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "1d011119-3dd1-4b68-b192-79e53e634a86",
+      "position": {
+        "x": 1805.97437,
+        "y": 268.40976,
+        "z": -440.075348
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "013d3597-244b-4c8d-8549-97dacab66d57",
+      "position": {
+        "x": 1867.41711,
+        "y": 255.33017,
+        "z": -533.066956
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "14f19791-e246-4bac-97e1-1911a8a148d3",
+      "position": {
+        "x": 1882.52588,
+        "y": 249.8138,
+        "z": -680.640747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "bcdeb7ad-27ae-4316-b3a2-3e0887d1e323",
+      "position": {
+        "x": 1969.26721,
+        "y": 62.25773,
+        "z": -693.700439
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "2dfb9c5c-998a-4857-8bd5-cec5dfc6ae07",
+      "position": {
+        "x": 1951.47827,
+        "y": 158.096481,
+        "z": -808.3773
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "ae6aa743-ba8e-4ebc-aa21-a5fe043e26d0",
+      "position": {
+        "x": 1889.29907,
+        "y": 234.151611,
+        "z": -927.008545
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "9a187061-2609-4961-b6b9-53fdcfeaa872",
+      "position": {
+        "x": 1826.21252,
+        "y": 355.885681,
+        "z": -948.144531
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "86f1979f-f7bd-4c2c-bd6b-920480cd44db",
+      "position": {
+        "x": 1774.73914,
+        "y": 462.544952,
+        "z": -902.80896
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "95445bb2-4a96-4d5a-bf82-3c5d5f54cb0c",
+      "position": {
+        "x": 1709.53284,
+        "y": 430.680145,
+        "z": -823.479736
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "48069ddd-09db-4404-bb2f-b7ac725f5519",
+      "position": {
+        "x": 1582.077,
+        "y": 527.1585,
+        "z": -817.0303
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "fd44ae27-1935-4345-9a44-849d98f07405",
+      "position": {
+        "x": 1984.75623,
+        "y": 43.9203377,
+        "z": -850.497437
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "04e41b00-5071-4066-9abb-9accf1bf8109",
+      "position": {
+        "x": 1883.22021,
+        "y": 72.83439,
+        "z": -960.843567
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "3822d480-f779-4141-8714-e31d95c13b9a",
+      "position": {
+        "x": 1793.68176,
+        "y": 208.29686,
+        "z": -1028.37012
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "7df6d691-a0eb-4cc3-a2b1-8a229872f4a0",
+      "position": {
+        "x": 1793.43433,
+        "y": 319.1687,
+        "z": -1022.03827
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "cf277670-9001-40a3-9952-c8632a15c74b",
+      "position": {
+        "x": 1638.327,
+        "y": 423.332733,
+        "z": -972.8275
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "ab426a0a-eee7-41e0-9f82-ecc8e821279b",
+      "position": {
+        "x": 1614.26526,
+        "y": 281.716217,
+        "z": -1016.85986
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "7d1a9614-8320-4c65-a605-45e8d599dbbc",
+      "position": {
+        "x": 1522.01831,
+        "y": 248.296768,
+        "z": -916.9297
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "5313dddb-b803-40b3-9d04-40f041e3850f",
+      "position": {
+        "x": 1523.938,
+        "y": 152.421051,
+        "z": -919.2981
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "afe65bd7-a809-4958-af58-8503e627cb40",
+      "position": {
+        "x": 1609.76648,
+        "y": 43.56568,
+        "z": -972.4499
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "43809ddd-fb28-4a92-bf64-440cdeee5bbf",
+      "position": {
+        "x": 1753.492,
+        "y": 75.63243,
+        "z": -987.8085
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "6842212c-206c-4def-b7e8-218902796c07",
+      "position": {
+        "x": 1702.48682,
+        "y": 184.449463,
+        "z": -1019.9613
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFogLODCLOSE-GLOBAL",
+      "id": "c05662d5-c308-4684-b53e-e77483b8f0f4",
+      "position": {
+        "x": 1585.63806,
+        "y": 196.921036,
+        "z": -985.0553
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

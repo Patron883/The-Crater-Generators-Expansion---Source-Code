@@ -1,0 +1,8545 @@
+{
+  "Entities": [
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b5525e07-ca4d-4242-9d34-d3831bf8d917",
+      "position": {
+        "x": 23.909008,
+        "y": -1047.47266,
+        "z": -2005.35278
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "00719ec4-eb6f-4d87-a07a-8fb8e7ccf213",
+      "position": {
+        "x": 30.5678539,
+        "y": -1047.47266,
+        "z": -1975.99988
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "6209aace-fc63-431f-afdd-5604e7426ee9",
+      "position": {
+        "x": 30.5678539,
+        "y": -1047.47266,
+        "z": -1942.389
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "f8e6d87c-5308-4657-bd95-8e43575b6ca9",
+      "position": {
+        "x": 30.5678539,
+        "y": -1047.47266,
+        "z": -1910.177
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "9273227a-9a58-4de5-959f-061303180614",
+      "position": {
+        "x": 1.658081,
+        "y": -1044.82178,
+        "z": -1866.293
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ad65b4bf-8119-4f44-96fd-000e81ceccde",
+      "position": {
+        "x": -24.7597351,
+        "y": -1044.82178,
+        "z": -1875.79834
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1e8ed9ee-8665-488e-a342-594cf1c216dd",
+      "position": {
+        "x": 19.9913368,
+        "y": -1047.33057,
+        "z": -1835.11731
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7573cdd2-8cd6-4a0a-8f97-7d412b572935",
+      "position": {
+        "x": 19.9913368,
+        "y": -1047.33057,
+        "z": -1887.52832
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e797865c-6435-427f-a8cc-49d56ae9d5e1",
+      "position": {
+        "x": 33.2232742,
+        "y": -1047.33057,
+        "z": -1861.11011
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2a0e2a51-335f-4ee4-a1cc-9757ad36c4d8",
+      "position": {
+        "x": 39.6494,
+        "y": -1048.79175,
+        "z": -1894.39893
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "81958440-0882-4def-a38e-f7510f0b200f",
+      "position": {
+        "x": 1.658081,
+        "y": -1044.82178,
+        "z": -1910.177
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4d18fe24-ea4c-44d6-a64d-b1b0eebd1153",
+      "position": {
+        "x": -24.7597351,
+        "y": -1044.82178,
+        "z": -1906.93713
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "08d76a08-40ee-4f1d-aa58-1fd5a12455d0",
+      "position": {
+        "x": -39.79346,
+        "y": -1044.82178,
+        "z": -1876.34
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "734f4e6e-7c46-43e2-8c94-796e4d9c7f09",
+      "position": {
+        "x": 1.658081,
+        "y": -1044.82178,
+        "z": -1947.3219
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e8e5d113-e1f5-4a9a-8910-9b567e67c173",
+      "position": {
+        "x": -17.1367626,
+        "y": -1044.82178,
+        "z": -1924.137
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "871812d8-2609-40e0-b24f-679c62cf4b53",
+      "position": {
+        "x": -32.1681,
+        "y": -1044.82178,
+        "z": -1893.901
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "32f4d246-a379-43b1-b672-3452c3187738",
+      "position": {
+        "x": 23.909008,
+        "y": -1047.47266,
+        "z": -2038.382
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "bec14b8b-b7ab-4df3-9721-83361d9c8dc7",
+      "position": {
+        "x": -3.216961,
+        "y": -1047.47266,
+        "z": -2013.9436
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b67e0190-9f8d-4358-ab7a-565ab428a791",
+      "position": {
+        "x": -33.932,
+        "y": -1122.64844,
+        "z": -1927.52
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "d2df5dfe-ab9d-4f63-baa5-49db5643f860",
+      "position": {
+        "x": -3.216961,
+        "y": -1045.82544,
+        "z": -1986.233
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "97eb233c-45cd-4c23-9f0f-3c9bf5611bab",
+      "position": {
+        "x": -3.216961,
+        "y": -1047.47266,
+        "z": -1961.55847
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "eaac5966-d3d5-468e-930d-0a5b2c93e1a9",
+      "position": {
+        "x": -22.27838,
+        "y": -1047.47266,
+        "z": -1963.69617
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "364aa2a3-1dd6-43e6-b911-46efa5520032",
+      "position": {
+        "x": -14.2238255,
+        "y": -1047.47266,
+        "z": -1994.02087
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e3b124e2-9aba-4521-b08f-7869690e1c7d",
+      "position": {
+        "x": -3.216961,
+        "y": -1047.47266,
+        "z": -2055.37061
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2825e578-8cc1-4ac1-a86a-3bb5bed6b808",
+      "position": {
+        "x": -3.216961,
+        "y": -1047.47266,
+        "z": -2030.99146
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4e8383ce-5454-4f00-add5-6238cbf5fca5",
+      "position": {
+        "x": -15.8515377,
+        "y": -1047.47266,
+        "z": -2013.53015
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "cdc376eb-02eb-43c5-ad3b-3152bb53796d",
+      "position": {
+        "x": -27.600708,
+        "y": -1047.47266,
+        "z": -1978.91162
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "6721159e-895f-4076-834d-55e9459e904a",
+      "position": {
+        "x": -41.24555,
+        "y": -1047.47266,
+        "z": -2038.382
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c9f847d5-a1d7-4ecf-83ef-60a5a556382e",
+      "position": {
+        "x": -41.24555,
+        "y": -1047.47266,
+        "z": -1970.35474
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "20fbc8a4-42ee-4da7-8016-f6aa9d46c5e1",
+      "position": {
+        "x": -59.1827164,
+        "y": -1047.47266,
+        "z": -1913.9342
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "939596f0-dd3c-44d2-b050-a08352e2f70f",
+      "position": {
+        "x": -76.25531,
+        "y": -1047.47266,
+        "z": -1862.08765
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c5ac7d48-ebb0-4b94-82ef-5014fecefa84",
+      "position": {
+        "x": -76.25531,
+        "y": -1047.47266,
+        "z": -1920.78748
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "eba291c2-9b32-4df6-84bc-9426960aaba2",
+      "position": {
+        "x": -61.4875565,
+        "y": -1047.47266,
+        "z": -1987.20386
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7317a20e-190a-479a-b81a-169ea3f4cb56",
+      "position": {
+        "x": -61.4875565,
+        "y": -1047.47266,
+        "z": -2038.14368
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "d5bc9979-1efb-4cdb-8026-4663a3a43ed4",
+      "position": {
+        "x": -48.24337,
+        "y": -1047.47266,
+        "z": -2076.59644
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a1d17466-4898-40a3-8e51-4e0bd86efd98",
+      "position": {
+        "x": -23.4055519,
+        "y": -1047.47266,
+        "z": -2076.59644
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "47958619-0e4f-4ad6-bfb3-c2c3d6b89ae3",
+      "position": {
+        "x": 5.048794,
+        "y": -1047.47266,
+        "z": -2076.59644
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2fc85e89-1b59-4372-8d88-b07ec811c066",
+      "position": {
+        "x": -16.4280777,
+        "y": -1047.47266,
+        "z": -2105.68384
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "d9cd00fe-407f-456a-b057-57cd253fe0a0",
+      "position": {
+        "x": 46.6877937,
+        "y": -1049.362,
+        "z": -2056.33887
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "5a3b05e7-f1ec-4590-b23e-6adfb110fa7f",
+      "position": {
+        "x": 56.1823845,
+        "y": -1050.54236,
+        "z": -2009.62708
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7a2abbe6-2f03-40eb-a743-82198e2527a5",
+      "position": {
+        "x": 37.2248955,
+        "y": -1049.362,
+        "z": -2105.05273
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "87341da2-9dfc-479b-8d88-ebf3526aa3ee",
+      "position": {
+        "x": -23.4055519,
+        "y": -1047.47266,
+        "z": -2129.14282
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b0bb27ad-cd3d-4a3b-8417-b8ad1b8965f9",
+      "position": {
+        "x": -97.0513153,
+        "y": -1047.47266,
+        "z": -1987.20386
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "02ad0cb3-c66d-4443-9084-76697b089032",
+      "position": {
+        "x": -97.0513153,
+        "y": -1047.47266,
+        "z": -1924.084
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2141182a-d988-4bb3-a908-84c9ffa19be1",
+      "position": {
+        "x": -158.84082,
+        "y": -1090.65491,
+        "z": -2010.5658
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.204637721,
+        "z": 0.0,
+        "w": 0.9788378
+      },
+      "scale": {
+        "x": 21.0354481,
+        "y": 150.470535,
+        "z": 26.987278
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ad259cf2-2956-4600-a454-fa3ce9d5e6db",
+      "position": {
+        "x": -95.23921,
+        "y": -1090.65491,
+        "z": -1860.43542
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fd203c0d-2cdf-4bb6-a040-59368e340499",
+      "position": {
+        "x": -89.3492,
+        "y": -1090.65491,
+        "z": -1961.67249
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "eb6fb739-2da0-4e7d-8368-e4f1f600667d",
+      "position": {
+        "x": -61.4026031,
+        "y": -1090.65491,
+        "z": -2019.97778
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "3d318d94-54da-44ba-9fba-a395e66082d6",
+      "position": {
+        "x": -32.64987,
+        "y": -1090.65491,
+        "z": -2084.771
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fca14c17-3e9c-4fa9-9c88-585f16f235b0",
+      "position": {
+        "x": -14.17981,
+        "y": -1090.65491,
+        "z": -2116.62183
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e368a697-aadb-4fb7-a5e1-a463fccb5233",
+      "position": {
+        "x": -77.8286743,
+        "y": -1090.65491,
+        "z": -1976.65027
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ca4d4387-58a9-4bda-9243-419331dbffa5",
+      "position": {
+        "x": -32.64987,
+        "y": -1090.65491,
+        "z": -2084.771
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "6df5e0ae-3ec6-4970-9f3a-61d6197e33e5",
+      "position": {
+        "x": -45.12272,
+        "y": -1090.65491,
+        "z": -2060.09814
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4ee16e3a-01e9-4f43-ad94-778face6069d",
+      "position": {
+        "x": 16.6498451,
+        "y": -1090.65491,
+        "z": -2078.50781
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "9c388745-9653-4c92-97ce-1225632492f1",
+      "position": {
+        "x": 40.27624,
+        "y": -1090.65491,
+        "z": -2040.20251
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b3de91e5-ccf8-4e34-a12a-76ee948920a7",
+      "position": {
+        "x": 12.5567837,
+        "y": -1090.65491,
+        "z": -1986.491
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "551b0ae8-deef-4d21-a55f-babd13f24bad",
+      "position": {
+        "x": 24.5147266,
+        "y": -1090.65491,
+        "z": -1944.7854
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fd9e26b5-4d0d-4fef-b5ef-5df782fe6725",
+      "position": {
+        "x": 24.5147266,
+        "y": -1090.65491,
+        "z": -1896.54126
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4a861c66-b106-4815-b0ff-794395b554c5",
+      "position": {
+        "x": 15.0218792,
+        "y": -1090.65491,
+        "z": -1847.174
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7d72d21d-31d3-4031-9114-f4e6dd0178f9",
+      "position": {
+        "x": -33.932,
+        "y": -1047.47266,
+        "z": -1927.52
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "9bf95c10-8df5-482d-a2c6-e160056e5890",
+      "position": {
+        "x": -33.932,
+        "y": -1122.64844,
+        "z": -1857.51465
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1829747e-2c20-454c-8674-3637769c00c3",
+      "position": {
+        "x": -54.4668465,
+        "y": -1122.64844,
+        "z": -1857.51465
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "44be64f0-49c0-4235-b6fc-d4d5fdaabec3",
+      "position": {
+        "x": -54.4668465,
+        "y": -1122.64844,
+        "z": -1932.92566
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e0f32351-6d88-4bbc-ab35-f9815a213b5d",
+      "position": {
+        "x": -27.9166412,
+        "y": -1122.64844,
+        "z": -2003.90845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4a0479b6-f1e4-436c-8fbb-3d3416a6a440",
+      "position": {
+        "x": -2.5476265,
+        "y": -1122.64844,
+        "z": -2055.68945
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "0ad87ce2-925d-47fd-af69-7fa461139ea1",
+      "position": {
+        "x": -24.8229942,
+        "y": -1122.64844,
+        "z": -1967.01672
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4a807ea3-2f62-421d-805b-b02bf78312c9",
+      "position": {
+        "x": -11.0205469,
+        "y": -1122.64844,
+        "z": -1908.54163
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "8f738ed5-8baa-4ec0-81e6-ba0982b562bf",
+      "position": {
+        "x": 26.2244587,
+        "y": -1058.12854,
+        "z": -1861.11011
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c76a5fe5-fd84-499e-abbc-2314dabcaa9a",
+      "position": {
+        "x": 31.6459026,
+        "y": -1058.12854,
+        "z": -1888.08948
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "656a2fcd-f010-4e88-9340-5e1642ae18a4",
+      "position": {
+        "x": 21.2197151,
+        "y": -1058.12854,
+        "z": -1834.987
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 16.7731323,
+        "y": 31.3278618,
+        "z": 16.7731323
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "957d80b6-5d9e-4d0a-9ba9-dc600f3472aa",
+      "position": {
+        "x": 24.1516914,
+        "y": -1059.61377,
+        "z": -2099.376
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "29c997f7-7f41-413e-975d-6b3beda338b3",
+      "position": {
+        "x": -18.1687431,
+        "y": -1035.84351,
+        "z": -1916.22571
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "71e751ee-5651-44ca-bd31-b7b1d55e06d8",
+      "position": {
+        "x": -39.6332626,
+        "y": -1029.66125,
+        "z": -1867.18054
+      },
+      "rotation": {
+        "x": -0.6672987,
+        "y": 0.0,
+        "z": -0.205194592,
+        "w": 0.7159663
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7bdbc75e-7567-4628-a7ab-6d2b02e0347e",
+      "position": {
+        "x": -40.9505577,
+        "y": -1024.40259,
+        "z": -1867.56177
+      },
+      "rotation": {
+        "x": -0.631926537,
+        "y": 0.0,
+        "z": -0.310001522,
+        "w": 0.7103295
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "3db988ff-b03c-493a-a0aa-43a794a632c6",
+      "position": {
+        "x": -50.2447128,
+        "y": -1020.46155,
+        "z": -1869.52173
+      },
+      "rotation": {
+        "x": -0.6936721,
+        "y": 0.0,
+        "z": -0.09455655,
+        "w": 0.7140575
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "967669ba-5b2b-4b34-887b-992c6033f9fd",
+      "position": {
+        "x": -39.5716553,
+        "y": -1017.53088,
+        "z": -1866.89514
+      },
+      "rotation": {
+        "x": -0.6524324,
+        "y": 0.0,
+        "z": -0.258008748,
+        "w": 0.7125753
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "66de037b-e69b-4b31-9848-916d7f184701",
+      "position": {
+        "x": -32.2282333,
+        "y": -1021.152,
+        "z": -1863.72461
+      },
+      "rotation": {
+        "x": -0.573969364,
+        "y": 0.0,
+        "z": -0.401119947,
+        "w": 0.713906169
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "cb1196f6-9ce5-4b86-a86c-b73797c99edf",
+      "position": {
+        "x": -32.9449921,
+        "y": -1027.37585,
+        "z": -1864.27344
+      },
+      "rotation": {
+        "x": -0.6281844,
+        "y": 0.0,
+        "z": -0.306340218,
+        "w": 0.715220332
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "d9e5c1e0-b1ed-43d6-aa6b-a1064075d758",
+      "position": {
+        "x": -36.1536179,
+        "y": -1022.03851,
+        "z": -1865.78748
+      },
+      "rotation": {
+        "x": -0.6405542,
+        "y": 0.0,
+        "z": -0.2834229,
+        "w": 0.7136959
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "83a06541-ec4c-4722-b441-eb1a1a977720",
+      "position": {
+        "x": -42.67824,
+        "y": -1020.712,
+        "z": -1868.63562
+      },
+      "rotation": {
+        "x": -0.6539234,
+        "y": 0.0,
+        "z": -0.258202821,
+        "w": 0.7111368
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "51c39ef9-db01-47fd-a568-612405c27f84",
+      "position": {
+        "x": -45.1906281,
+        "y": -1024.43555,
+        "z": -1869.483
+      },
+      "rotation": {
+        "x": -0.6442394,
+        "y": 0.0,
+        "z": -0.278090835,
+        "w": 0.7124753
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "80e9ba2b-0055-441c-9635-905436a18ab7",
+      "position": {
+        "x": -50.76453,
+        "y": -1026.83069,
+        "z": -1869.85681
+      },
+      "rotation": {
+        "x": -0.680937469,
+        "y": 0.0,
+        "z": -0.180714041,
+        "w": 0.709694743
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "5eb403cd-61d9-4dcf-a55e-ca37ceab5951",
+      "position": {
+        "x": -44.3098068,
+        "y": -1028.874,
+        "z": -1869.25122
+      },
+      "rotation": {
+        "x": -0.6722573,
+        "y": 0.0,
+        "z": -0.198791251,
+        "w": 0.713128448
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "8651c682-f638-48e4-ae96-65268f17367a",
+      "position": {
+        "x": -46.878418,
+        "y": -1032.9259,
+        "z": -1869.72632
+      },
+      "rotation": {
+        "x": -0.698182642,
+        "y": 0.0,
+        "z": 0.0742954239,
+        "w": 0.7120542
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2dd69046-dd9f-43e0-a83b-40565992bfae",
+      "position": {
+        "x": -50.42389,
+        "y": -1031.31714,
+        "z": -1869.80054
+      },
+      "rotation": {
+        "x": -0.681203067,
+        "y": 0.0,
+        "z": -0.1751052,
+        "w": 0.710844934
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ab10443e-08d3-421e-bbf1-befb15b52dec",
+      "position": {
+        "x": -43.51054,
+        "y": -1033.61292,
+        "z": -1869.09912
+      },
+      "rotation": {
+        "x": -0.6716962,
+        "y": 0.0,
+        "z": -0.20161967,
+        "w": 0.7128631
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "623000ed-530d-4521-be0c-2bebc94d2432",
+      "position": {
+        "x": -38.0453453,
+        "y": -1034.322,
+        "z": -1866.83215
+      },
+      "rotation": {
+        "x": -0.6652987,
+        "y": 0.0,
+        "z": -0.2058017,
+        "w": 0.717651248
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1048c8e4-f333-4c97-948b-9a80df2e5551",
+      "position": {
+        "x": -34.8260956,
+        "y": -1030.255,
+        "z": -1865.43164
+      },
+      "rotation": {
+        "x": -0.6384401,
+        "y": 0.0,
+        "z": -0.267095149,
+        "w": 0.721841037
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "9ba75269-6ddd-4951-89f4-e318db8354fd",
+      "position": {
+        "x": -33.0469666,
+        "y": -1033.71448,
+        "z": -1864.53369
+      },
+      "rotation": {
+        "x": -0.5900589,
+        "y": 0.0,
+        "z": -0.3706939,
+        "w": 0.7172284
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000012,
+        "z": 1.00000012
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a978cba9-f7a1-4ee0-943b-676e4cbe008a",
+      "position": {
+        "x": -36.8837852,
+        "y": -1026.089,
+        "z": -1866.20081
+      },
+      "rotation": {
+        "x": -0.6369453,
+        "y": 0.0,
+        "z": -0.288403,
+        "w": 0.7149297
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000012,
+        "z": 1.00000012
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "09466d1b-a1b3-48cd-87d3-4a2dc90a4099",
+      "position": {
+        "x": -38.54605,
+        "y": -1023.99066,
+        "z": -1866.649
+      },
+      "rotation": {
+        "x": -0.6418424,
+        "y": 0.0,
+        "z": -0.259038985,
+        "w": 0.721759737
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "10cb4ab2-557e-4af4-981e-28a54e43a27e",
+      "position": {
+        "x": -39.19672,
+        "y": -1021.3241,
+        "z": -1866.82422
+      },
+      "rotation": {
+        "x": -0.636612833,
+        "y": 0.0,
+        "z": -0.280580938,
+        "w": 0.7183303
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ee0d6fa8-8ef4-40a9-a821-a05c182b32f5",
+      "position": {
+        "x": -37.6607971,
+        "y": -1022.53333,
+        "z": -1866.33838
+      },
+      "rotation": {
+        "x": -0.674528539,
+        "y": 0.0,
+        "z": -0.180580959,
+        "w": 0.715822458
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "92e77d40-c229-4826-a133-6c7a84a728f0",
+      "position": {
+        "x": -35.0168724,
+        "y": -1024.32,
+        "z": -1865.32715
+      },
+      "rotation": {
+        "x": -0.6689899,
+        "y": 0.0,
+        "z": -0.2182358,
+        "w": 0.71051085
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "eae955f0-d0fe-49a2-bde1-4147909fc0b0",
+      "position": {
+        "x": -33.435585,
+        "y": -1024.175,
+        "z": -1864.43054
+      },
+      "rotation": {
+        "x": -0.6281844,
+        "y": 0.0,
+        "z": -0.306340218,
+        "w": 0.715220332
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000012,
+        "z": 1.00000012
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ccd26d00-5738-448a-b2cc-e4f39f53c872",
+      "position": {
+        "x": -33.98195,
+        "y": -1021.65814,
+        "z": -1864.7384
+      },
+      "rotation": {
+        "x": -0.5808827,
+        "y": 0.0,
+        "z": -0.390191764,
+        "w": 0.7143708
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "990cca9a-99f8-4462-99cf-052b94449c6f",
+      "position": {
+        "x": -34.37892,
+        "y": -1026.33582,
+        "z": -1865.05469
+      },
+      "rotation": {
+        "x": -0.6229907,
+        "y": 0.0,
+        "z": -0.325329959,
+        "w": 0.711366951
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "883c7042-c0b6-43ee-8bc7-7fd191b80622",
+      "position": {
+        "x": -36.45154,
+        "y": -1023.97589,
+        "z": -1865.959
+      },
+      "rotation": {
+        "x": -0.6405542,
+        "y": 0.0,
+        "z": -0.2834229,
+        "w": 0.7136959
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7ac2defb-f2b3-450c-ab93-7aa4af70ca32",
+      "position": {
+        "x": -35.5286331,
+        "y": -1027.67346,
+        "z": -1865.62585
+      },
+      "rotation": {
+        "x": -0.6369453,
+        "y": 0.0,
+        "z": -0.288403,
+        "w": 0.7149297
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000012,
+        "z": 1.00000012
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "96458235-6681-4d77-bb10-c4a4dd8d0b25",
+      "position": {
+        "x": -33.49372,
+        "y": -1029.115,
+        "z": -1864.63037
+      },
+      "rotation": {
+        "x": -0.6229907,
+        "y": 0.0,
+        "z": -0.325329959,
+        "w": 0.711366951
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "8212a13b-bb43-4193-a56d-310fc5541e58",
+      "position": {
+        "x": -33.1099052,
+        "y": -1031.29712,
+        "z": -1864.49
+      },
+      "rotation": {
+        "x": -0.5910816,
+        "y": 0.0,
+        "z": -0.36875692,
+        "w": 0.717384756
+      },
+      "scale": {
+        "x": 0.99999994,
+        "y": 1.00000012,
+        "z": 1.00000012
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ff94ba87-cfb8-4157-9153-e25884c1e4d8",
+      "position": {
+        "x": -34.2866478,
+        "y": -1032.22314,
+        "z": -1865.24854
+      },
+      "rotation": {
+        "x": -0.5915777,
+        "y": 0.0,
+        "z": -0.3556561,
+        "w": 0.72356385
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "31f55c60-bd9a-464c-921a-07c6cc98ac27",
+      "position": {
+        "x": -34.62462,
+        "y": -1034.728,
+        "z": -1865.52612
+      },
+      "rotation": {
+        "x": -0.641623735,
+        "y": 0.0,
+        "z": -0.271423668,
+        "w": 0.7173899
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ce0d4906-9c55-4258-a508-1d0d59d1df09",
+      "position": {
+        "x": -36.2093735,
+        "y": -1034.112,
+        "z": -1866.1521
+      },
+      "rotation": {
+        "x": -0.6451256,
+        "y": 0.0,
+        "z": -0.264204264,
+        "w": 0.7169443
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7827b1bb-3e59-44d6-9897-f220aa473163",
+      "position": {
+        "x": -36.3539658,
+        "y": -1031.92322,
+        "z": -1866.145
+      },
+      "rotation": {
+        "x": -0.6451256,
+        "y": 0.0,
+        "z": -0.264204264,
+        "w": 0.7169443
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c0947a9c-cc60-45d4-8f4f-31c83537780c",
+      "position": {
+        "x": -36.8207169,
+        "y": -1029.78394,
+        "z": -1866.26245
+      },
+      "rotation": {
+        "x": -0.6369453,
+        "y": 0.0,
+        "z": -0.288403,
+        "w": 0.7149297
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "aeade6de-1dee-42df-b056-aff9746f4670",
+      "position": {
+        "x": -37.82081,
+        "y": -1028.13342,
+        "z": -1866.56445
+      },
+      "rotation": {
+        "x": -0.6402769,
+        "y": 0.0,
+        "z": -0.258407176,
+        "w": 0.7233749
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4c7feaa9-42e7-4776-a6ac-a519573944be",
+      "position": {
+        "x": -38.5188522,
+        "y": -1026.13037,
+        "z": -1866.74463
+      },
+      "rotation": {
+        "x": -0.6672987,
+        "y": 0.0,
+        "z": -0.205194592,
+        "w": 0.7159663
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e0f9bef9-d83b-41b0-b563-3f789d42b94e",
+      "position": {
+        "x": -39.893322,
+        "y": -1024.3949,
+        "z": -1867.29126
+      },
+      "rotation": {
+        "x": -0.6077843,
+        "y": 0.0,
+        "z": -0.334798485,
+        "w": 0.7200752
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "16b82f04-3c71-4015-8bd7-2bd6f9ed89f3",
+      "position": {
+        "x": -39.38003,
+        "y": -1027.83887,
+        "z": -1867.05457
+      },
+      "rotation": {
+        "x": -0.6672987,
+        "y": 0.0,
+        "z": -0.205194592,
+        "w": 0.7159663
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7a58cb8d-1adb-4688-a5a2-095c5a0e6f2a",
+      "position": {
+        "x": -40.636467,
+        "y": -1026.41467,
+        "z": -1867.44263
+      },
+      "rotation": {
+        "x": -0.6677067,
+        "y": 0.0,
+        "z": -0.217439458,
+        "w": 0.711960554
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "bf188f61-fa2c-404b-b621-7f78d03376f3",
+      "position": {
+        "x": -38.3015366,
+        "y": -1030.96021,
+        "z": -1866.80554
+      },
+      "rotation": {
+        "x": -0.6652987,
+        "y": 0.0,
+        "z": -0.2058017,
+        "w": 0.717651248
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "f240c7d4-8a92-49cb-95bb-fadb24d175d9",
+      "position": {
+        "x": -39.7123642,
+        "y": -1032.19971,
+        "z": -1867.281
+      },
+      "rotation": {
+        "x": -0.6652987,
+        "y": 0.0,
+        "z": -0.2058017,
+        "w": 0.717651248
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fb4b5400-8972-406f-b7ed-6e21b9126a91",
+      "position": {
+        "x": -37.8964043,
+        "y": -1032.70459,
+        "z": -1866.92651
+      },
+      "rotation": {
+        "x": -0.5847478,
+        "y": 0.0,
+        "z": -0.179321319,
+        "w": 0.791147232
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "da408999-4b5f-4275-88f2-a86a53b7940d",
+      "position": {
+        "x": -40.12504,
+        "y": -1034.32422,
+        "z": -1867.46851
+      },
+      "rotation": {
+        "x": -0.67989254,
+        "y": 0.0,
+        "z": -0.1677129,
+        "w": 0.7138757
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "becf4de4-3039-49ac-9fe2-bb141f5b6a5b",
+      "position": {
+        "x": -41.76,
+        "y": -1034.15942,
+        "z": -1868.26868
+      },
+      "rotation": {
+        "x": -0.5801905,
+        "y": 0.0,
+        "z": -0.395059526,
+        "w": 0.7122549
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "60554c86-c990-45f1-9bac-7c516f26f507",
+      "position": {
+        "x": -41.4591446,
+        "y": -1032.05823,
+        "z": -1868.02673
+      },
+      "rotation": {
+        "x": -0.5801905,
+        "y": 0.0,
+        "z": -0.395059526,
+        "w": 0.7122549
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "05305047-70c6-4ec0-af89-94daefccbae2",
+      "position": {
+        "x": -41.2503052,
+        "y": -1029.82483,
+        "z": -1867.845
+      },
+      "rotation": {
+        "x": -0.5801905,
+        "y": 0.0,
+        "z": -0.395059526,
+        "w": 0.7122549
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "be7e5854-da13-4085-a0b3-ef24367158fc",
+      "position": {
+        "x": -41.2835121,
+        "y": -1027.829,
+        "z": -1867.83557
+      },
+      "rotation": {
+        "x": -0.548051238,
+        "y": 0.0,
+        "z": -0.429597139,
+        "w": 0.717695057
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "89be3af7-486d-4b2d-a22c-34eb56aec74d",
+      "position": {
+        "x": -41.8678,
+        "y": -1025.50964,
+        "z": -1868.20459
+      },
+      "rotation": {
+        "x": -0.548051238,
+        "y": 0.0,
+        "z": -0.429597139,
+        "w": 0.717695057
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "9e3bb1a3-3260-47e4-b81f-fdb6adc512f2",
+      "position": {
+        "x": -50.4195976,
+        "y": -1023.3111,
+        "z": -1869.6615
+      },
+      "rotation": {
+        "x": -0.6587414,
+        "y": 0.0,
+        "z": -0.227252588,
+        "w": 0.717228
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1319022b-a1c0-4a76-8794-9656091722b5",
+      "position": {
+        "x": -50.75966,
+        "y": -1024.99,
+        "z": -1869.79541
+      },
+      "rotation": {
+        "x": -0.6623752,
+        "y": 0.0,
+        "z": -0.213711783,
+        "w": 0.7180435
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "42824db7-0ff9-40c4-9864-968c46198f23",
+      "position": {
+        "x": -48.4127464,
+        "y": -1025.39929,
+        "z": -1869.481
+      },
+      "rotation": {
+        "x": -0.7008421,
+        "y": 0.0,
+        "z": -0.01715328,
+        "w": 0.7131102
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c9b2cc5a-adbc-49dc-84db-4a9d7627c3aa",
+      "position": {
+        "x": -47.4754257,
+        "y": -1027.64441,
+        "z": -1869.55481
+      },
+      "rotation": {
+        "x": -0.700913131,
+        "y": 0.0,
+        "z": 0.09723259,
+        "w": 0.70658803
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fad0f825-8c3b-41d4-81f0-597d63a265f0",
+      "position": {
+        "x": -45.15346,
+        "y": -1026.48962,
+        "z": -1869.5011
+      },
+      "rotation": {
+        "x": -0.6442394,
+        "y": 0.0,
+        "z": -0.278090835,
+        "w": 0.7124753
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "aa598bd3-c78b-4c3c-a162-9d97e77275be",
+      "position": {
+        "x": -43.3875237,
+        "y": -1023.11475,
+        "z": -1868.88843
+      },
+      "rotation": {
+        "x": -0.680651,
+        "y": 0.0,
+        "z": -0.166190147,
+        "w": 0.713508964
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "803b55dc-3c1e-4d8a-bbac-867140f91076",
+      "position": {
+        "x": -41.0521431,
+        "y": -1019.232,
+        "z": -1867.51318
+      },
+      "rotation": {
+        "x": -0.6291773,
+        "y": 0.0,
+        "z": -0.308652848,
+        "w": 0.713350832
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "d02d2476-ec53-4b92-98cb-f2dbd71ef7ca",
+      "position": {
+        "x": -46.015564,
+        "y": -1030.89587,
+        "z": -1869.73523
+      },
+      "rotation": {
+        "x": -0.68776983,
+        "y": 0.0,
+        "z": -0.137664288,
+        "w": 0.7127561
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "708c43a1-816c-4487-bce9-2540efbb545d",
+      "position": {
+        "x": -48.90542,
+        "y": -1031.92444,
+        "z": -1869.59973
+      },
+      "rotation": {
+        "x": -0.7005909,
+        "y": 0.0,
+        "z": -0.0223054625,
+        "w": 0.713214457
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ec4b5f55-fa73-44d7-8583-eb4919b031d0",
+      "position": {
+        "x": -50.7962875,
+        "y": -1028.92773,
+        "z": -1869.8811
+      },
+      "rotation": {
+        "x": -0.680937469,
+        "y": 0.0,
+        "z": -0.180714041,
+        "w": 0.709694743
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "6b17269b-acec-47d9-868e-b7da78e6c7c1",
+      "position": {
+        "x": -45.399292,
+        "y": -1034.20068,
+        "z": -1869.67456
+      },
+      "rotation": {
+        "x": -0.690701246,
+        "y": 0.0,
+        "z": -0.1320957,
+        "w": 0.710972965
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e4001028-6c44-47da-aadf-01f51c9ea559",
+      "position": {
+        "x": -43.0442047,
+        "y": -1030.80017,
+        "z": -1868.91113
+      },
+      "rotation": {
+        "x": -0.6716962,
+        "y": 0.0,
+        "z": -0.20161967,
+        "w": 0.7128631
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "22e85ae6-6f84-452a-9461-c29582c5c6dc",
+      "position": {
+        "x": -42.7048645,
+        "y": -1028.21985,
+        "z": -1868.765
+      },
+      "rotation": {
+        "x": -0.6722573,
+        "y": 0.0,
+        "z": -0.198791251,
+        "w": 0.713128448
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "799c6085-284e-4334-ac4a-e469a2b1b74c",
+      "position": {
+        "x": -47.0631256,
+        "y": -1025.89856,
+        "z": -1869.64514
+      },
+      "rotation": {
+        "x": -0.69912827,
+        "y": 0.0,
+        "z": -0.210727021,
+        "w": 0.683237731
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "38050556-fbf4-4b0a-9443-3942f1e5958e",
+      "position": {
+        "x": -39.4312935,
+        "y": -1019.31744,
+        "z": -1866.86938
+      },
+      "rotation": {
+        "x": -0.6524324,
+        "y": 0.0,
+        "z": -0.258008748,
+        "w": 0.7125753
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "b31de8e9-b510-4a93-a175-32eb749f9665",
+      "position": {
+        "x": -19.5647812,
+        "y": -1035.84351,
+        "z": -1903.697
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "5b48bc5a-58d2-4c22-a2fa-1c7c0ea67089",
+      "position": {
+        "x": -21.4323425,
+        "y": -1035.84351,
+        "z": -1892.10376
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "1b416e3e-0590-4647-b67d-5696a4a03a7c",
+      "position": {
+        "x": -22.32033,
+        "y": -1035.84351,
+        "z": -1883.33887
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "c38f88ea-ff1f-494c-8f64-0aaef2b7b7f8",
+      "position": {
+        "x": -25.1678982,
+        "y": -1035.84351,
+        "z": -1874.26062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "62314258-503e-4f12-9e83-1cb41f899bce",
+      "position": {
+        "x": -28.0848827,
+        "y": -1035.84351,
+        "z": -1865.03918
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "346f06cd-124c-4b00-a23a-9dd7e342dddb",
+      "position": {
+        "x": -42.9117126,
+        "y": -1035.84351,
+        "z": -1916.37256
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "21fc9e09-3290-4993-9553-8a92275e8c93",
+      "position": {
+        "x": -48.8862,
+        "y": -1035.84351,
+        "z": -1894.2373
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "1873c904-9931-4cd5-8282-871ea4ec9ff6",
+      "position": {
+        "x": -44.763485,
+        "y": -1035.84351,
+        "z": -1905.463
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "c489c8f3-e07b-4095-ba98-889edf184851",
+      "position": {
+        "x": -52.2562332,
+        "y": -1035.84351,
+        "z": -1883.31409
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "58baa967-e577-4efb-87db-320518dbd8c5",
+      "position": {
+        "x": -53.8112755,
+        "y": -1035.84351,
+        "z": -1874.76929
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "b04adb9d-dbc4-480a-b3e1-5c451fb1c6ee",
+      "position": {
+        "x": -53.8476448,
+        "y": -1035.84351,
+        "z": -1868.64124
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999956,
+        "z": 0.0,
+        "w": 0.00296730967
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "5e4f18a9-cd6a-4194-8939-9c902f0ba8e7",
+      "position": {
+        "x": -31.7881775,
+        "y": -1025.74231,
+        "z": -1915.35071
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Oblong",
+      "id": "912a599a-f83f-4265-84f6-31125e3d3d57",
+      "position": {
+        "x": -36.0215225,
+        "y": -1026.25342,
+        "z": -1883.96179
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.488362074,
+        "z": 0.0,
+        "w": 0.872641146
+      },
+      "scale": {
+        "x": 11.9913673,
+        "y": 11.9913673,
+        "z": 11.9913673
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "b68d25e7-3f51-47f9-a298-23107d6df44e",
+      "position": {
+        "x": -28.9571514,
+        "y": -1019.15027,
+        "z": -1915.35071
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "d9b68e11-66bf-4fa7-b15c-0067ab21302a",
+      "position": {
+        "x": -37.2789764,
+        "y": -1034.88232,
+        "z": -1884.19275
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "b13d1465-a951-483a-8616-a1027eab8109",
+      "position": {
+        "x": -37.2789764,
+        "y": -1019.15027,
+        "z": -1884.19275
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "ca305c79-6aff-4e62-9b6d-d981f62b1058",
+      "position": {
+        "x": -40.1074333,
+        "y": -1031.307,
+        "z": -1869.43518
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "50424a74-cb91-4ab4-8fad-2ed6ecccbab1",
+      "position": {
+        "x": -40.4980125,
+        "y": -1019.15027,
+        "z": -1863.34424
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 9.645254,
+        "y": 9.645254,
+        "z": 20.4488945
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_SeaDragon",
+      "id": "6f8d4b5c-6119-4e72-98bf-3c13580e932a",
+      "position": {
+        "x": 3.64113045,
+        "y": -1029.17639,
+        "z": -1993.27625
+      },
+      "rotation": {
+        "x": -0.09167293,
+        "y": -0.0194943417,
+        "z": -0.27373156,
+        "w": 0.9572289
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Gasopod",
+      "id": "a5083516-f460-4e1e-997d-6637f672f3f7",
+      "position": {
+        "x": -6.6636467,
+        "y": -1033.78491,
+        "z": -1943.12427
+      },
+      "rotation": {
+        "x": 0.0427691,
+        "y": 0.0,
+        "z": -0.0281773061,
+        "w": 0.998687565
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Reefback",
+      "id": "6bebd762-2e78-4472-b372-bc85fb5ab583",
+      "position": {
+        "x": -66.25155,
+        "y": -1038.59424,
+        "z": -1947.19727
+      },
+      "rotation": {
+        "x": -0.188191429,
+        "y": 0.8805844,
+        "z": 0.139161617,
+        "w": 0.412054747
+      },
+      "scale": {
+        "x": 6.47164631,
+        "y": 6.471645,
+        "z": 6.47164726
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Boneshark",
+      "id": "e87580a7-2eab-4a4b-a808-b31f9012ddef",
+      "position": {
+        "x": -47.95907,
+        "y": -1038.18152,
+        "z": -2014.16577
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_RiverProwler",
+      "id": "73587f13-8b6c-494b-9aa8-607b27972a17",
+      "position": {
+        "x": -37.0669365,
+        "y": -1036.61218,
+        "z": -1994.9259
+      },
+      "rotation": {
+        "x": -0.113543235,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.9935331
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Crabsquid",
+      "id": "b9d6a04e-e024-4dcb-a73e-3efb7aab12b3",
+      "position": {
+        "x": -30.9560852,
+        "y": -1039.83191,
+        "z": -1961.9646
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Stalker",
+      "id": "ba2478b8-e5e0-4192-b9d9-e4fe6f672c68",
+      "position": {
+        "x": 42.74391,
+        "y": -1038.88489,
+        "z": -1901.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_GhostLeviathan",
+      "id": "63dfc8fc-a602-4f8e-8695-af4e0671f365",
+      "position": {
+        "x": 41.31239,
+        "y": -1039.58276,
+        "z": -1956.95117
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.7645886,
+        "w": 0.6445187
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_SeaDragon",
+      "id": "3e69360e-d625-4bf6-b1bb-88265d5d227a",
+      "position": {
+        "x": 63.9201927,
+        "y": -1030.73865,
+        "z": -2054.67358
+      },
+      "rotation": {
+        "x": -0.019905109,
+        "y": 0.2831277,
+        "z": -0.157273561,
+        "w": 0.945889831
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Reaper",
+      "id": "c4a5d120-96d8-41ec-a271-7678d34d4be0",
+      "position": {
+        "x": 73.3565,
+        "y": -1041.54907,
+        "z": -2005.75757
+      },
+      "rotation": {
+        "x": 0.0771229938,
+        "y": 0.425778031,
+        "z": -0.0364535563,
+        "w": 0.9007976
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Reaper",
+      "id": "fdf3d9ce-b8d5-4ced-a665-a58a8391a6bf",
+      "position": {
+        "x": -81.21144,
+        "y": -1038.64465,
+        "z": -2007.85449
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Reaper",
+      "id": "a7acbb91-392d-4733-84b4-f8554ba44336",
+      "position": {
+        "x": -56.0183334,
+        "y": -1043.40918,
+        "z": -1977.90649
+      },
+      "rotation": {
+        "x": -0.45802635,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.8889386
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Reaper",
+      "id": "dc1e67c7-1227-4cb6-afd4-071091355e2b",
+      "position": {
+        "x": -37.5675163,
+        "y": -1016.00006,
+        "z": -1898.54138
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Warper",
+      "id": "46bb7b8a-db57-4155-ab16-45d97cb52ad4",
+      "position": {
+        "x": 3.176732,
+        "y": -1035.27881,
+        "z": -1913.36975
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellGround_Rock_LoadFar",
+      "id": "c0a31bee-02aa-4477-81cb-e7c8110a0910",
+      "position": {
+        "x": 141.685745,
+        "y": -918.61145,
+        "z": -1743.96643
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 2.449564,
+        "y": 2.4495635,
+        "z": 2.4495635
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "605bd4b2-9381-46a7-98ab-99ff6e94c23e",
+      "position": {
+        "x": 143.601761,
+        "y": -917.842,
+        "z": -1763.19739
+      },
+      "rotation": {
+        "x": 0.03507389,
+        "y": 0.0,
+        "z": -0.00775395054,
+        "w": 0.999354661
+      },
+      "scale": {
+        "x": 7.16084957,
+        "y": 7.16084862,
+        "z": 7.16084862
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_PurplePineTree",
+      "id": "1b0d7637-3bc5-4693-9f72-ec5e94816acb",
+      "position": {
+        "x": 142.275681,
+        "y": -916.48114,
+        "z": -1762.96924
+      },
+      "rotation": {
+        "x": 0.165982664,
+        "y": 0.0,
+        "z": -0.141750842,
+        "w": 0.975887537
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Tentacle-VERYFAR",
+      "id": "c4e17c67-f339-4652-bb9a-9c0877919c78",
+      "position": {
+        "x": 129.996536,
+        "y": -916.6401,
+        "z": -1809.16687
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "64bb32ad-cec3-42fc-a4c3-a2c948094871",
+      "position": {
+        "x": 93.29618,
+        "y": -890.455444,
+        "z": -1830.86682
+      },
+      "rotation": {
+        "x": 0.118953064,
+        "y": 0.0,
+        "z": 0.105293714,
+        "w": 0.987301052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e13a6405-b3a1-4b6e-b275-d3a8e6078b18",
+      "position": {
+        "x": 93.39186,
+        "y": -891.233459,
+        "z": -1828.14355
+      },
+      "rotation": {
+        "x": 0.118953064,
+        "y": 0.0,
+        "z": 0.105293714,
+        "w": 0.987301052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Ice_Bones_2_Transparent",
+      "id": "fccf3117-e934-49b0-8df7-178e0325f995",
+      "position": {
+        "x": 155.384964,
+        "y": -913.0713,
+        "z": -1788.36584
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_Corpse_Crabsquid",
+      "id": "b9266cf0-7607-4bfa-84c4-62b9f5a381d0",
+      "position": {
+        "x": 152.070175,
+        "y": -906.577,
+        "z": -1786.59924
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "2db757aa-bf0c-433e-8602-98854d640889",
+      "id": "e3102184-8c35-4cae-b1c3-f3e66d42527e",
+      "position": {
+        "x": 90.67019,
+        "y": -1039.301,
+        "z": -1904.99219
+      },
+      "rotation": {
+        "x": -0.816364944,
+        "y": 0.0400069356,
+        "z": 0.573325932,
+        "w": 0.0569662973
+      },
+      "scale": {
+        "x": 0.666409254,
+        "y": 0.666408837,
+        "z": 0.6664092
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "31013cc6-24ad-4add-9ad7-42f93ac9bfeb",
+      "id": "51a8ab35-4064-41be-bbbf-fcd5819a4f79",
+      "position": {
+        "x": 28.0170326,
+        "y": -1035.0116,
+        "z": -1927.01147
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.767501831,
+        "w": 0.6410469
+      },
+      "scale": {
+        "x": 0.8036438,
+        "y": 0.8036438,
+        "z": 0.8036438
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "a6a347cb-b211-4ba8-84fe-a841b2fc5709",
+      "id": "51fb3d4d-832d-4196-9b5b-1cc9482594bd",
+      "position": {
+        "x": 172.581,
+        "y": -1055.35693,
+        "z": -1940.76074
+      },
+      "rotation": {
+        "x": 0.2027672,
+        "y": -0.9183129,
+        "z": 0.178310648,
+        "w": 0.289468944
+      },
+      "scale": {
+        "x": 0.682475269,
+        "y": 0.6824753,
+        "z": 0.682475269
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "3f2ae32f-9f80-4dee-af72-2cca5569145c",
+      "id": "78c92c7e-3e0f-408e-a64e-f9b5e7c4d705",
+      "position": {
+        "x": 236.795029,
+        "y": -1029.55237,
+        "z": -1990.44373
+      },
+      "rotation": {
+        "x": -0.6200591,
+        "y": -0.353798777,
+        "z": -0.347037315,
+        "w": 0.6082091
+      },
+      "scale": {
+        "x": 0.5821936,
+        "y": 0.5821936,
+        "z": 0.5821936
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "113f3997-9c10-4394-951f-3c17876f37ef",
+      "position": {
+        "x": 204.142258,
+        "y": -1035.00024,
+        "z": -1978.08423
+      },
+      "rotation": {
+        "x": -0.0557880253,
+        "y": -0.118196614,
+        "z": 0.7821964,
+        "w": 0.60916847
+      },
+      "scale": {
+        "x": 0.338896,
+        "y": 0.338896066,
+        "z": 0.338896
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "abc8d2f7-0d65-411f-8e8e-d5266915bd9d",
+      "position": {
+        "x": 215.638229,
+        "y": -1038.82764,
+        "z": -1960.56958
+      },
+      "rotation": {
+        "x": 0.923263967,
+        "y": 0.096512,
+        "z": -0.178425476,
+        "w": 0.326241553
+      },
+      "scale": {
+        "x": 0.306856781,
+        "y": 0.306856781,
+        "z": 0.306856781
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "97d515a0-d84b-4cee-ab44-5b2523359cf8",
+      "position": {
+        "x": 215.8869,
+        "y": -1039.25793,
+        "z": -1975.95789
+      },
+      "rotation": {
+        "x": 0.904062331,
+        "y": 0.1156103,
+        "z": 0.333520144,
+        "w": -0.240976915
+      },
+      "scale": {
+        "x": 0.328756332,
+        "y": 0.328756332,
+        "z": 0.328756332
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "aa4e89a7-2064-428f-9daa-9e38f4d425d6",
+      "position": {
+        "x": 202.369736,
+        "y": -1037.78247,
+        "z": -1966.24292
+      },
+      "rotation": {
+        "x": 0.09677339,
+        "y": -0.08177729,
+        "z": 0.76195693,
+        "w": 0.6351135
+      },
+      "scale": {
+        "x": 0.1455504,
+        "y": 0.1455504,
+        "z": 0.14555037
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "e6eecb42-3fee-4db3-a4c9-b29c1f3b1811",
+      "position": {
+        "x": 228.9447,
+        "y": -985.093567,
+        "z": -1986.967
+      },
+      "rotation": {
+        "x": 0.803575,
+        "y": -0.0737241954,
+        "z": 0.536945462,
+        "w": -0.246011451
+      },
+      "scale": {
+        "x": 0.341426849,
+        "y": 0.34142682,
+        "z": 0.34142682
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "03b87158-cc83-49b7-8a22-b80e54a29983",
+      "position": {
+        "x": 234.679443,
+        "y": -983.2442,
+        "z": -1961.42993
+      },
+      "rotation": {
+        "x": 0.8065747,
+        "y": 0.13264963,
+        "z": 0.450470328,
+        "w": 0.359051168
+      },
+      "scale": {
+        "x": 0.346159279,
+        "y": 0.3461594,
+        "z": 0.34615925
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "cbbf962a-485f-47e3-a1f1-5fb48936ac30",
+      "position": {
+        "x": 252.2841,
+        "y": -982.6555,
+        "z": -1979.65662
+      },
+      "rotation": {
+        "x": 0.5062516,
+        "y": 0.0,
+        "z": 0.7387612,
+        "w": -0.444906056
+      },
+      "scale": {
+        "x": 0.367435843,
+        "y": 0.3674358,
+        "z": 0.367435843
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "20fb809e-bd7b-45a5-86e5-3f933d93ac74",
+      "position": {
+        "x": 253.697189,
+        "y": -1043.02808,
+        "z": -2018.765
+      },
+      "rotation": {
+        "x": -0.00442948658,
+        "y": -0.147081614,
+        "z": 0.96306175,
+        "w": 0.225520536
+      },
+      "scale": {
+        "x": 0.355466664,
+        "y": 0.3554667,
+        "z": 0.355466664
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "624bfcd0-b1a8-4bad-9c5b-82ebd423347e",
+      "position": {
+        "x": 277.391968,
+        "y": -1040.25964,
+        "z": -2015.55176
+      },
+      "rotation": {
+        "x": -0.116452187,
+        "y": -0.0126342466,
+        "z": -0.890629232,
+        "w": 0.439384639
+      },
+      "scale": {
+        "x": 0.3957265,
+        "y": 0.3957265,
+        "z": 0.3957265
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "926522a3-d090-46cf-b451-92acd52817b2",
+      "position": {
+        "x": 263.063324,
+        "y": -1040.27881,
+        "z": -2000.91614
+      },
+      "rotation": {
+        "x": 0.8636434,
+        "y": 0.0,
+        "z": 0.175985858,
+        "w": 0.472386658
+      },
+      "scale": {
+        "x": 0.292409182,
+        "y": 0.2924092,
+        "z": 0.292409152
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "45a600a6-465d-4202-a5a1-824bf684bca7",
+      "position": {
+        "x": 111.520676,
+        "y": -934.267456,
+        "z": -1830.25647
+      },
+      "rotation": {
+        "x": -0.968314,
+        "y": -0.090500474,
+        "z": -0.0216599125,
+        "w": 0.231751233
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "0cbc7e0f-f753-4d8d-9161-7ead9570b0de",
+      "position": {
+        "x": 153.5558,
+        "y": -924.56665,
+        "z": -1826.08057
+      },
+      "rotation": {
+        "x": 0.9727473,
+        "y": 0.0,
+        "z": -0.0312797427,
+        "w": -0.2297482
+      },
+      "scale": {
+        "x": 0.566056132,
+        "y": 0.566056132,
+        "z": 0.566056132
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "37ea521a-6be4-437c-8ed7-6b453d9218a8",
+      "id": "315b86d3-1be8-4cb4-88dd-2a5c17417cce",
+      "position": {
+        "x": 131.789963,
+        "y": -938.648132,
+        "z": -1780.05847
+      },
+      "rotation": {
+        "x": 0.4085464,
+        "y": 0.0,
+        "z": 0.911277831,
+        "w": -0.0516008548
+      },
+      "scale": {
+        "x": 0.633938,
+        "y": 0.6339381,
+        "z": 0.633938
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "90472e9a-43db-4527-bfeb-ec51ad7e636c",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "ac2fd366-f931-47b5-8b98-f696cc079675",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "97e606b1-8796-4a0a-b078-9d071755706b",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "6be8bcf2-3351-4136-acd3-b21de02ab437",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0c86c37e-79c4-4570-bd2b-10db2853faae",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0a45118e-edcb-4303-a59c-60feb7c5305f",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "49aab8b4-214c-4ce4-b3c3-8c42608435a5",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0c2b3c22-333f-48f1-a6c8-7199548c3c98",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "92a511af-88b4-4d58-bc81-d62b63f083ae",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "48bf0279-3400-4cd7-8b17-3aba5464fd40",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "4834d2ea-1323-4d09-abad-61e95da302ef",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "e46f57a5-7b92-43aa-9d57-984536cd240c",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "f18bf906-ad21-4cce-8a7a-0e491331d7a8",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "b0fda5fd-6bc7-4bf0-b7d0-c0216bff05c8",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "a5f2ee6a-4f4f-4f01-90af-0b70d422e837",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "f66e89a7-e57f-4992-a23c-b38600149b3c",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "5f64b432-d283-4185-991f-8499f003d537",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "592616e2-42aa-47ec-b84d-ba2cfd246a9a",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "f1c1782a-506b-452b-961e-0de389f0a8cb",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "c78b2b5f-52c5-422c-91d2-4260e6f1dfac",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "a339fea6-dbbe-4a78-ac90-bf10701bb605",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "1a6d5493-cb3f-4436-8f37-a1e46f96742b",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "76744191-4e3a-4d2a-901c-3426a9f54f89",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "c3f6a8ef-2c55-4075-8954-20f75b63680e",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "d21e8499-b4c7-42ee-ae6b-6e8b3e753ed0",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "8bb56e87-f880-4139-bd45-168320a89d6b",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "37887e67-9726-484b-b609-ac95db22ef0c",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "9b627a10-bd98-44e7-bce5-b91a99393d66",
+      "position": {
+        "x": 147.5753,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "733adc1b-7f4f-48fe-8ef9-980283b1ee8b",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "4c2de57c-7de9-40e7-8156-4fe36f561ddc",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "aee04377-ba30-40bd-9817-e2f8530cbe82",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "613c265b-f1d0-4443-8390-0df358cc73f0",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "a99f541a-5bf2-49dc-b7f5-d84d2ca47abf",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "7b5820b1-6726-4bc3-9cc3-410b660cab0f",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "356d4e82-c0b9-4626-b85d-c39c3e9acf89",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "959c3073-bbe7-47ab-b7ef-68a9acdac03b",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "818e7388-8f9d-46f9-ac4d-5adc3ead14db",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "c9bc84c4-e79a-4033-858c-16dd7f516fc0",
+      "position": {
+        "x": 108.152878,
+        "y": -1005.48047,
+        "z": -2157.842
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0968d163-6798-40b1-a50d-eac421310a55",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "04d2abe3-4c17-49a8-b007-4f5df18ba0a0",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "e010a8bf-e308-491b-b2b5-e87647dcb423",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "2448d747-70dd-4e07-a933-d1bce16f51a2",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "ae44dc6f-396b-4e45-a3cc-169b10e9f955",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "bc99af49-53f4-4f38-bcfa-c0ac6923ed0e",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "7cc28c0b-fcf6-472e-b5f4-2ec844f38ca3",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0b9f777d-0ee6-41a5-8fad-b5a71de12ad7",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "3b8b1a9e-4ead-4ae2-b4a8-62e42ee03ce3",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "01327a3e-5199-417f-bb86-bd304570b79b",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2137.76685
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "040f853c-9b1b-4b53-93b9-f361f127f821",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "3cf2ec52-19b2-45bc-b841-51e35787b8f4",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "ba37b350-b924-4666-8bf7-970c1062c99b",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "b0332bf1-c601-4937-aa24-554fe26cc740",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "2a2f051b-e574-4189-9eb9-885e19324914",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "15d0a46c-581e-4309-a442-f94a7135f9c4",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "b50c8408-7148-40d0-b9f2-6ced5bfb1559",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "7d732169-86b1-479c-b81a-7194f42349b6",
+      "position": {
+        "x": 77.34251,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0df38b80-acdc-4d6a-aa80-82225d4cf808",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "246fd066-07ad-4476-b96b-99c70852c9aa",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "e4f27e9e-77c4-4fdb-a6f0-fbf2e6e7a802",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "dd4ee8c6-8fa9-46b1-aec9-87178d08436d",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "047dcb58-b8d2-4e60-bc88-3afab4e8a995",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "724ea0f6-713c-4fce-82b4-f917ed877a27",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "4156759a-e0fc-472d-bed7-09faa1cc9036",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "611e07bf-6fc0-4279-a341-bc7577e11706",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "f8d3560a-8659-4fa9-ba12-64e495e4dfaf",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "b9fdcf2b-cd55-47b1-b75a-234264d6656f",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "a1ff63f8-d6bf-47bf-a37b-7530228271b9",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "9926d1c7-7e1c-4e57-aa25-25fb5c65e0b6",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "d6002298-a52c-451d-a3b3-b2bbec2ee105",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "0fb5f88e-eac4-4a34-842e-db12978ddd34",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "b7790a7d-244b-4f3d-ac85-bb153ef82208",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "37d3f134-51c0-4d84-b122-85e19f71a09d",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "858c4994-8c9e-46bf-b9b1-05eab61c8c49",
+      "position": {
+        "x": 128.086609,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "10c94462-9677-476d-95b3-3d86ff4d414e",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "12dd9ff4-5266-4f36-a969-7bdd1a3123de",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "c2d1b29e-c606-49e0-bbe9-5432126caf20",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "e451f167-bb0c-4d03-b10b-8fcde45de5f1",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2187.823
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "50f5c6d0-d61f-41b0-9f3e-a40729f4182a",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2195.89526
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "3d22e00f-43b8-475b-8b79-01a79cc7dc0c",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2195.89526
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Elec2-VERYFAR",
+      "id": "96f22dce-4473-42de-aaa7-9b9f2e5fcbe6",
+      "position": {
+        "x": 152.469452,
+        "y": -1005.48047,
+        "z": -2195.89526
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 4779.54443,
+        "y": 4779.54443,
+        "z": 4779.54443
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2d478d94-1fbb-4be9-b975-c1d91310cf0a",
+      "position": {
+        "x": -94.60499,
+        "y": -1047.47266,
+        "z": -2038.14368
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "eaa5f93d-6f6f-4254-8abc-683c45509d8c",
+      "position": {
+        "x": -73.1214142,
+        "y": -1047.47266,
+        "z": -2074.0835
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "bab8dfad-e3af-4372-bc12-624ddcd97682",
+      "position": {
+        "x": -48.24337,
+        "y": -1047.47266,
+        "z": -2114.3064
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a64d7046-0313-4125-bccb-a63329fb2513",
+      "position": {
+        "x": -134.832367,
+        "y": -1045.28723,
+        "z": -1951.92371
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "52531bc1-08df-4b97-933c-ec968b5574ac",
+      "position": {
+        "x": -134.832367,
+        "y": -1049.52112,
+        "z": -1874.72119
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "298e24d7-1540-4791-98f6-1a83c2584d7a",
+      "position": {
+        "x": -139.719055,
+        "y": -1046.44873,
+        "z": -2024.415
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a398bdf6-c10c-46cc-ad98-ac4c09e6915a",
+      "position": {
+        "x": -109.698631,
+        "y": -1047.47266,
+        "z": -2055.14746
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.548021257,
+        "z": 0.0,
+        "w": 0.8364644
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e676d4c8-3331-45c4-871f-bd7a735ecf55",
+      "position": {
+        "x": -134.832367,
+        "y": -1014.32581,
+        "z": -2006.95215
+      },
+      "rotation": {
+        "x": 0.459593117,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.8881296
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 71.14133,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b0cb44ba-a88c-4737-8f59-6ac236d6fa43",
+      "position": {
+        "x": -161.8202,
+        "y": -1045.28723,
+        "z": -1950.50146
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b0fad19e-1371-4699-bd86-0a2ac950c6ae",
+      "position": {
+        "x": -165.653931,
+        "y": -1045.28723,
+        "z": -1974.09375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "c19069c9-ff37-434e-b3c8-c1867df7a6c9",
+      "position": {
+        "x": -170.3616,
+        "y": -1045.28723,
+        "z": -1828.72546
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1f00f01d-0574-4434-b76a-87b1c87833d6",
+      "position": {
+        "x": -170.3616,
+        "y": -1045.28723,
+        "z": -1896.0094
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e88cf70e-231c-4d7e-bd35-68179cc3ff0d",
+      "position": {
+        "x": -232.157837,
+        "y": -1044.6062,
+        "z": -1887.03723
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "901fdf1b-5c49-4eeb-94de-2b5dc5eb3988",
+      "position": {
+        "x": -193.1204,
+        "y": -1043.80859,
+        "z": -1919.22217
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1c7b194b-715b-4dc4-b5d7-9f1561987364",
+      "position": {
+        "x": -231.403336,
+        "y": -1028.669,
+        "z": -1890.21228
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715923
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "12876eb1-5a9b-479e-9f83-a3c0bdcca821",
+      "position": {
+        "x": -194.264557,
+        "y": -1044.6062,
+        "z": -1858.6261
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "98501252-eec3-406c-8503-70b9cfcbd9a3",
+      "position": {
+        "x": -218.8217,
+        "y": -1044.6062,
+        "z": -1937.371
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.260455668,
+        "z": 0.0,
+        "w": 0.9654858
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.98727
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "3b011792-62c2-49ef-a4f2-47a54ffe8465",
+      "position": {
+        "x": -232.144211,
+        "y": -1044.6062,
+        "z": -1905.15051
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0128271105,
+        "z": 0.0,
+        "w": 0.999917746
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.98727
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "bb0a9521-9ec8-4911-80be-e36b81cf45d6",
+      "position": {
+        "x": -188.765579,
+        "y": -1043.90076,
+        "z": -1975.31873
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.260455668,
+        "z": 0.0,
+        "w": 0.9654858
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.98727
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a946972f-0ea5-4537-af72-96a12c6e40cd",
+      "position": {
+        "x": -178.348846,
+        "y": -1043.90076,
+        "z": -2021.82581
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.260455668,
+        "z": 0.0,
+        "w": 0.9654858
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 31.3278618,
+        "z": 26.98727
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "fab2bff6-5691-4421-9372-0f44bc881c36",
+      "position": {
+        "x": -222.167023,
+        "y": -1044.6062,
+        "z": -1847.73315
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3975018,
+        "z": 0.0,
+        "w": 0.9176014
+      },
+      "scale": {
+        "x": 21.0354462,
+        "y": 31.3278618,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a1fa645f-f480-4c3a-b860-38fbfe7efca3",
+      "position": {
+        "x": -213.978348,
+        "y": -1044.6062,
+        "z": -1831.35974
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3975018,
+        "z": 0.0,
+        "w": 0.9176014
+      },
+      "scale": {
+        "x": 21.0354462,
+        "y": 31.3278618,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "52acbec6-f381-4ed5-9e49-d00a78e0fac4",
+      "position": {
+        "x": -193.252792,
+        "y": -1044.6062,
+        "z": -1799.812
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3975018,
+        "z": 0.0,
+        "w": 0.9176014
+      },
+      "scale": {
+        "x": 21.0354462,
+        "y": 31.3278618,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "c8ef64c4-0b10-4556-b597-cd789b21fbe8",
+      "id": "852c3e72-791a-4a00-a5a6-c41da682feb4",
+      "position": {
+        "x": -177.134552,
+        "y": -1021.23431,
+        "z": -1882.64941
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.551496744,
+        "z": 0.0,
+        "w": 0.834177136
+      },
+      "scale": {
+        "x": 2.00000072,
+        "y": 2.0,
+        "z": 2.00000143
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ec5a107d-e8a0-43d6-bba1-d1af921540dc",
+      "position": {
+        "x": -95.23921,
+        "y": -1090.65491,
+        "z": -1913.9342
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ac88f44a-9670-44ee-98c3-bbcc298b9fcc",
+      "position": {
+        "x": -210.7573,
+        "y": -1090.65491,
+        "z": -1871.26807
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.209025621,
+        "z": 0.0,
+        "w": 0.977910161
+      },
+      "scale": {
+        "x": 21.0354462,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "845bb763-adc3-4a70-9241-b41e9495dfc8",
+      "position": {
+        "x": -196.572739,
+        "y": -1090.65491,
+        "z": -1829.19556
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.41874662,
+        "z": 0.0,
+        "w": 0.9081031
+      },
+      "scale": {
+        "x": 21.0354481,
+        "y": 150.470535,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "7ff7b3c2-e857-4267-8061-c09e6e77e22d",
+      "position": {
+        "x": -161.439362,
+        "y": -1090.65491,
+        "z": -1799.20044
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.6248441,
+        "z": 0.0,
+        "w": 0.7807496
+      },
+      "scale": {
+        "x": 21.03545,
+        "y": 150.470535,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "89b9f25a-8c1c-47dc-a61e-a2d7532a30c3",
+      "position": {
+        "x": -118.230911,
+        "y": -1090.65491,
+        "z": -1802.15967
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8988102,
+        "z": 0.0,
+        "w": 0.4383381
+      },
+      "scale": {
+        "x": 21.03545,
+        "y": 150.470535,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ee2627e5-4c27-48d8-a266-021dcc645ef2",
+      "position": {
+        "x": -78.3382645,
+        "y": -1090.65491,
+        "z": -1818.12415
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8988102,
+        "z": 0.0,
+        "w": 0.4383381
+      },
+      "scale": {
+        "x": 21.03545,
+        "y": 150.470535,
+        "z": 26.9872742
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "73747c69-929c-43d9-8dbc-bbc8f6e51d13",
+      "position": {
+        "x": -210.7573,
+        "y": -1090.65491,
+        "z": -1913.9342
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 21.0354443,
+        "y": 150.470535,
+        "z": 26.9872723
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1220ab75-7eb0-45ea-b72c-fd1801c5b033",
+      "position": {
+        "x": -187.177368,
+        "y": -1090.65491,
+        "z": -1962.067
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.204637721,
+        "z": 0.0,
+        "w": 0.9788378
+      },
+      "scale": {
+        "x": 21.0354481,
+        "y": 150.470535,
+        "z": 26.9872761
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "564265f3-3c09-47ad-8264-0c733ec36ee9",
+      "position": {
+        "x": -125.625084,
+        "y": -1090.65491,
+        "z": -2031.52917
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.375467062,
+        "z": 0.0,
+        "w": 0.9268358
+      },
+      "scale": {
+        "x": 21.0354481,
+        "y": 150.470535,
+        "z": 26.9872818
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "2237169e-1b11-4622-b0d7-d5e2fbd1a132",
+      "position": {
+        "x": -88.29979,
+        "y": -1090.65491,
+        "z": -2052.26831
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.375467062,
+        "z": 0.0,
+        "w": 0.9268358
+      },
+      "scale": {
+        "x": 21.0354481,
+        "y": 150.470535,
+        "z": 26.98729
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "6bfe22dd-4a23-40a3-b072-c55b2ce2132a",
+      "position": {
+        "x": -71.37835,
+        "y": -1122.64844,
+        "z": -2027.85693
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "ba82f736-0d38-464e-a1b8-807a97c312f6",
+      "position": {
+        "x": -126.86084,
+        "y": -1122.64844,
+        "z": -1994.08118
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "40c55566-8dc7-424a-b588-7db174457637",
+      "position": {
+        "x": -85.04813,
+        "y": -1122.64844,
+        "z": -1973.05
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "b66a2318-611d-401f-ba28-ff66721f3d18",
+      "position": {
+        "x": -85.04813,
+        "y": -1122.64844,
+        "z": -1905.59509
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "509f8099-bc3a-4cf5-8cf7-0f46aa81eeb4",
+      "position": {
+        "x": -135.729935,
+        "y": -1122.64844,
+        "z": -1934.14709
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "25bc297c-680b-4c08-b0ca-e3bc3a995ab0",
+      "position": {
+        "x": -166.175934,
+        "y": -1122.64844,
+        "z": -1934.14709
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "1878500d-2308-410a-a0ab-a8a01a503012",
+      "position": {
+        "x": -181.1345,
+        "y": -1122.64844,
+        "z": -1892.538
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "52f697b3-ad82-48bb-ba1d-9dcf5ca7395a",
+      "position": {
+        "x": -169.538361,
+        "y": -1122.64844,
+        "z": -1844.50415
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4f4024c6-2af3-4ce0-a4d7-7c02b4c6caff",
+      "position": {
+        "x": -132.702271,
+        "y": -1122.64844,
+        "z": -1833.03357
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "97d427f6-c1b1-447b-9166-024209a20a67",
+      "position": {
+        "x": -132.702271,
+        "y": -1122.64844,
+        "z": -1888.29126
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 34.5760078,
+        "y": 94.9572,
+        "z": 33.8309631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "4f03033d-0050-4e72-8b2c-ba9424416f61",
+      "position": {
+        "x": -122.45388,
+        "y": -1008.487,
+        "z": -1825.73352
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "84fb7f4f-5af6-4ab0-a0c0-e01b12c4fd4f",
+      "position": {
+        "x": -167.64946,
+        "y": -1034.99536,
+        "z": -1807.829
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "da3abf89-68e9-4147-b095-70163d6e6b95",
+      "position": {
+        "x": -109.464592,
+        "y": -1034.99536,
+        "z": -1841.99683
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "3a9adb10-1697-4a64-8ae3-f06f70034402",
+      "position": {
+        "x": -114.773689,
+        "y": -1019.05481,
+        "z": -1842.31653
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "8fd89173-e99a-47b2-bc6d-b8fce5ecf5e5",
+      "position": {
+        "x": -139.156677,
+        "y": -1034.99536,
+        "z": -1822.11133
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "f6d9aa88-aae3-48e3-b5c2-4ebd2b4cec81",
+      "id": "c628c983-9d0a-42da-b616-7372a915e59c",
+      "position": {
+        "x": -186.983719,
+        "y": -999.0709,
+        "z": -1946.41187
+      },
+      "rotation": {
+        "x": -0.703644931,
+        "y": 0.11832872,
+        "z": 0.116190232,
+        "w": 0.6909284
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.87869263,
+        "z": 0.9836614
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "f6d9aa88-aae3-48e3-b5c2-4ebd2b4cec81",
+      "id": "8c179f94-2d5f-4eb9-8a8e-43d2468347a8",
+      "position": {
+        "x": -165.013062,
+        "y": -999.240845,
+        "z": -1955.72888
+      },
+      "rotation": {
+        "x": -0.703644931,
+        "y": 0.11832872,
+        "z": 0.116190232,
+        "w": 0.6909284
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.87869287,
+        "z": 1.00879073
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "f6d9aa88-aae3-48e3-b5c2-4ebd2b4cec81",
+      "id": "280c413d-b9f7-4920-a63a-88fa3227a522",
+      "position": {
+        "x": -179.49231,
+        "y": -998.6833,
+        "z": -1925.1615
+      },
+      "rotation": {
+        "x": 0.11832875,
+        "y": 0.703644931,
+        "z": 0.6909284,
+        "w": -0.116190262
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.87869263,
+        "z": 0.9836614
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "f6d9aa88-aae3-48e3-b5c2-4ebd2b4cec81",
+      "id": "fc93f54a-cf62-4500-9816-98978754292d",
+      "position": {
+        "x": -157.5274,
+        "y": -998.8536,
+        "z": -1934.49365
+      },
+      "rotation": {
+        "x": 0.11832875,
+        "y": 0.703644931,
+        "z": 0.6909284,
+        "w": -0.116190262
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.87869263,
+        "z": 1.00879073
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "80f6c46a-ecfe-4a19-b05f-0466eafde411",
+      "id": "bd8daff0-f65e-48cd-82c6-6f4e70230375",
+      "position": {
+        "x": -165.957932,
+        "y": -1001.50842,
+        "z": -1910.1062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5487324,
+        "z": 0.0,
+        "w": 0.835998058
+      },
+      "scale": {
+        "x": 1.000001,
+        "y": 1.0,
+        "z": 1.00000143
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "c87c75bd-0342-4ece-8f9b-a1a22c205456",
+      "id": "ac72fb65-5ca0-430d-8fdb-98eca044c931",
+      "position": {
+        "x": -171.062057,
+        "y": -1003.07281,
+        "z": -1939.18665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.979161441,
+        "z": 0.0,
+        "w": -0.203083485
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PrecursorBlock1-VERYFAR",
+      "id": "3c2e02e9-8627-4255-9b51-0841035fb49c",
+      "position": {
+        "x": -176.8375,
+        "y": -995.0985,
+        "z": -1936.777
+      },
+      "rotation": {
+        "x": -0.143319055,
+        "y": 0.143319055,
+        "z": -0.692430258,
+        "w": 0.692430258
+      },
+      "scale": {
+        "x": 9.868252,
+        "y": 11.2295389,
+        "z": 3.56214142
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "8b5e6a02-533c-44cb-9f34-d2773aa82dc4",
+      "id": "f308639b-f12d-4c2b-ab3e-c3ee7fa6d1a2",
+      "position": {
+        "x": -171.77272,
+        "y": -1001.54266,
+        "z": -1938.96362
+      },
+      "rotation": {
+        "x": -0.6924271,
+        "y": 0.143869191,
+        "z": 0.143333852,
+        "w": 0.6923163
+      },
+      "scale": {
+        "x": 1.3,
+        "y": 1.0,
+        "z": 0.8500001
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "11e3ab1a-3848-4992-a40c-078eb43431fd",
+      "id": "a57227c8-d691-469b-a724-553e00eca00f",
+      "position": {
+        "x": -198.088776,
+        "y": -1017.03656,
+        "z": -1906.36609
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5434305,
+        "z": 0.0,
+        "w": 0.839454234
+      },
+      "scale": {
+        "x": 1.00000024,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "350f9702-701e-41a3-bfc7-15f4856cd823",
+      "position": {
+        "x": -182.897751,
+        "y": -1020.00848,
+        "z": -1889.32666
+      },
+      "rotation": {
+        "x": -0.043019928,
+        "y": 0.16324535,
+        "z": -0.251171619,
+        "w": 0.9531071
+      },
+      "scale": {
+        "x": 4.78815556,
+        "y": 23.19366,
+        "z": 3.65716243
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "258d971e-48b1-4cef-955c-a0222586d0c5",
+      "id": "cbb8e2e9-ff5f-48ea-8f2b-afa8f1b9bef4",
+      "position": {
+        "x": -170.540558,
+        "y": -1021.26904,
+        "z": -1873.83447
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8397734,
+        "z": 0.0,
+        "w": 0.5429371
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "e3c00f35-51e1-4583-ac1c-7726cbef26d5",
+      "position": {
+        "x": -158.007309,
+        "y": -1028.78882,
+        "z": -1813.80359
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.264002621,
+        "z": 0.0,
+        "w": 0.964522
+      },
+      "scale": {
+        "x": 19.86849,
+        "y": 72.1794052,
+        "z": 19.5715942
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Tetrahedron",
+      "id": "37cc9eb0-9c4b-4e29-86c8-2fd505a60896",
+      "position": {
+        "x": -173.649124,
+        "y": -1017.68024,
+        "z": -1863.67273
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.241661474,
+        "z": 0.0,
+        "w": 0.970360637
+      },
+      "scale": {
+        "x": 4.054521,
+        "y": 5.72005653,
+        "z": 6.16678333
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_04",
+      "id": "93bfb721-addb-40c3-b57f-6079cb5def6c",
+      "position": {
+        "x": -175.632,
+        "y": -1018.00604,
+        "z": -1861.95923
+      },
+      "rotation": {
+        "x": 0.5287422,
+        "y": -0.2789226,
+        "z": 0.36390093,
+        "w": 0.7142899
+      },
+      "scale": {
+        "x": 0.7641455,
+        "y": 0.764145255,
+        "z": 0.764145255
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_01",
+      "id": "01420c82-07d8-492b-a0e6-df5df362c8aa",
+      "position": {
+        "x": -174.242325,
+        "y": -1018.05042,
+        "z": -1858.71631
+      },
+      "rotation": {
+        "x": 0.240821391,
+        "y": 0.271091968,
+        "z": 0.703303754,
+        "w": 0.6114557
+      },
+      "scale": {
+        "x": 0.404196382,
+        "y": 0.404196382,
+        "z": 0.404196441
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Round",
+      "id": "a3cb2d52-0c9e-440b-8dc9-ace22f4d179c",
+      "position": {
+        "x": -182.175034,
+        "y": -1022.18793,
+        "z": -1851.252
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.81228864,
+        "y": 1.0,
+        "z": 1.69738293
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellGround",
+      "id": "1b71d65c-68c2-4598-b387-af0a6e62e158",
+      "position": {
+        "x": -181.1723,
+        "y": -1019.90533,
+        "z": -1835.1521
+      },
+      "rotation": {
+        "x": -0.439287,
+        "y": -0.2059836,
+        "z": -0.071472846,
+        "w": 0.8714869
+      },
+      "scale": {
+        "x": 2.449564,
+        "y": 2.44956374,
+        "z": 2.44956374
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_03",
+      "id": "796837ae-6509-466a-a258-5f3294294507",
+      "position": {
+        "x": -183.8194,
+        "y": -1018.17242,
+        "z": -1835.16992
+      },
+      "rotation": {
+        "x": -0.504743457,
+        "y": -0.290872872,
+        "z": 0.6891405,
+        "w": 0.430943578
+      },
+      "scale": {
+        "x": 0.220642745,
+        "y": 0.22064276,
+        "z": 0.22064276
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellGround",
+      "id": "683f1318-36ac-42b9-a618-4cf1203b74af",
+      "position": {
+        "x": -181.6937,
+        "y": -1024.07275,
+        "z": -1838.0741
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 2.449564,
+        "y": 2.4495635,
+        "z": 2.4495635
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "95e2c987-8960-45ca-b543-a9b9a38f4f26",
+      "position": {
+        "x": -183.725,
+        "y": -1023.20557,
+        "z": -1838.17432
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.240489,
+        "y": 1.64350045,
+        "z": 1.391633
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "PrecursorSCLOutpostTerminalLog1Part2",
+      "id": "ebb607d2-7db5-41d1-8a98-e2c65a76a0cc",
+      "position": {
+        "x": -183.44104,
+        "y": -1022.79132,
+        "z": -1837.72827
+      },
+      "rotation": {
+        "x": -0.116118178,
+        "y": -0.428219,
+        "z": 0.06748586,
+        "w": 0.8936391
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_PrecursorWarperFactoryBase",
+      "id": "8527bb6e-9e97-49ed-9743-37da4cc54098",
+      "position": {
+        "x": -189.584381,
+        "y": -1023.38574,
+        "z": -1851.43958
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.4264172,
+        "z": 0.0,
+        "w": 0.9045266
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTeleport2",
+      "id": "a0f5ad59-191a-4701-a729-9d0ff2070356",
+      "position": {
+        "x": -142.679443,
+        "y": -1009.22546,
+        "z": -1910.78149
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.8509318,
+        "z": 0.0,
+        "w": 0.525276244
+      },
+      "scale": {
+        "x": 0.6718848,
+        "y": 0.6718848,
+        "z": 0.6718848
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "WhiteKeyTerminal",
+      "id": "7333f5c8-dc37-49a7-9a36-a8654b28daa7",
+      "position": {
+        "x": -146.501984,
+        "y": -1009.32263,
+        "z": -1902.49609
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.84065634,
+        "z": 0.0,
+        "w": 0.541569
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "WhiteKeyForceField",
+      "id": "07997cb1-deeb-4562-8e7e-8f8adcc9dac5",
+      "position": {
+        "x": -150.100189,
+        "y": -1006.244,
+        "z": -1904.89526
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.201765984,
+        "z": 0.0,
+        "w": 0.979433835
+      },
+      "scale": {
+        "x": 0.351478428,
+        "y": 1.81319726,
+        "z": 1.81319737
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "066e533d-f854-435d-82c6-b28ba59858e0",
+      "id": "cbc79179-885f-4993-be85-46b242e6697c",
+      "position": {
+        "x": -142.772171,
+        "y": -1009.24316,
+        "z": -1904.30518
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PrecursorSCLOutpostTerminalLog1Part1",
+      "id": "619863b7-cc79-400c-8f88-245096e63a9b",
+      "position": {
+        "x": -200.133286,
+        "y": -1017.23,
+        "z": -1913.731
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9765594,
+        "z": 0.0,
+        "w": 0.215248078
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "bcf12257-5b57-49e3-bfbc-113ff9ad59df",
+      "position": {
+        "x": -168.4228,
+        "y": -1013.3598,
+        "z": -1918.48389
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.217481211,
+        "z": 0.0,
+        "w": 0.9760645
+      },
+      "scale": {
+        "x": 3.62840676,
+        "y": 17.6284561,
+        "z": 7.45778656
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "92fb421e-a3f6-4b0b-8542-fd4faee4202a",
+      "id": "3a2a12b7-a183-43d8-a92c-5a3661524889",
+      "position": {
+        "x": 107.610733,
+        "y": -980.0619,
+        "z": -1921.42932
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.330889016,
+        "z": 0.0,
+        "w": 0.9436697
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "b1d76d15-f5ec-4ee9-a895-1a547f8020ef",
+      "id": "7314f9ba-fcbe-449d-b815-b95facef65a5",
+      "position": {
+        "x": 97.56679,
+        "y": -976.7487,
+        "z": -1921.87549
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedLight30",
+      "id": "f37aabce-6c6c-49bc-bdd9-7da9a1c5cd16",
+      "position": {
+        "x": 93.94039,
+        "y": -1041.19958,
+        "z": -1944.85986
+      },
+      "rotation": {
+        "x": -0.1863266,
+        "y": 0.0,
+        "z": 0.08934894,
+        "w": 0.9784167
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "RedLight30",
+      "id": "2f1c59aa-09bb-4a29-914c-0b8cc335a197",
+      "position": {
+        "x": 93.26588,
+        "y": -1037.99133,
+        "z": -1930.125
+      },
+      "rotation": {
+        "x": -0.1863266,
+        "y": 0.0,
+        "z": 0.08934894,
+        "w": 0.9784167
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedLight30",
+      "id": "1121b742-bbbe-43ef-8d90-bdc538258eaf",
+      "position": {
+        "x": 69.94504,
+        "y": -1036.19067,
+        "z": -1938.65466
+      },
+      "rotation": {
+        "x": -0.1863266,
+        "y": 0.0,
+        "z": 0.08934894,
+        "w": 0.9784167
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "PrecursorCube-VERYFAR",
+      "id": "8d9e04b9-4c7d-437d-a6e8-fb2a394d6d93",
+      "position": {
+        "x": 272.2793,
+        "y": -1027.82422,
+        "z": -2008.40588
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.8204418,
+        "y": 0.820441544,
+        "z": 0.8204418
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "b1d76d15-f5ec-4ee9-a895-1a547f8020ef",
+      "id": "aba53acb-7af8-4135-8970-4aafe796b592",
+      "position": {
+        "x": -167.05278,
+        "y": -1005.09857,
+        "z": -1919.23889
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "d209ef8e-ac76-474f-a2fe-367f6c28f125",
+      "id": "ec60a5e7-cb70-4f89-9746-d84eca04cd59",
+      "position": {
+        "x": -171.235184,
+        "y": -1010.40283,
+        "z": -1901.02466
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "84264e4b-1302-48d5-9031-f8f148f63674",
+      "id": "de37b13e-b867-4bbe-a414-c2a6f0217ed9",
+      "position": {
+        "x": -186.10675,
+        "y": -1016.54553,
+        "z": -1916.48694
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "4f86f57f-aeb0-45f9-8c20-ceb8227aa80a",
+      "id": "4699ba34-a3a8-4599-b5ef-449624f93abe",
+      "position": {
+        "x": -200.313324,
+        "y": -1015.01251,
+        "z": -1913.87915
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.00000334,
+        "y": 1.0,
+        "z": 1.00000334
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "d3645d71-518d-4546-9b68-a3352b07399a",
+      "id": "374f00dd-7ae0-4218-86cf-d70543870060",
+      "position": {
+        "x": -186.765076,
+        "y": -1021.90161,
+        "z": -1842.69788
+      },
+      "rotation": {
+        "x": -0.2268443,
+        "y": 0.6446115,
+        "z": -0.382153928,
+        "w": 0.622074068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "5230c017-e8f5-4125-a016-f1ae47b7996c",
+      "position": {
+        "x": -187.583847,
+        "y": -1022.9436,
+        "z": -1841.96375
+      },
+      "rotation": {
+        "x": 0.316481829,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.9485986
+      },
+      "scale": {
+        "x": 1.9541868,
+        "y": 7.138745,
+        "z": 1.391633
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "3d625dbb-d15a-4351-bca0-0a0526f01e6e",
+      "id": "175e0ba3-0216-4416-a56d-b642e7f15f0c",
+      "position": {
+        "x": -171.37735,
+        "y": -1023.33893,
+        "z": -1850.8092
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.209421024,
+        "z": 0.0,
+        "w": 0.9778256
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "67acd25f-9e63-45b9-bef2-e6a85dd5eb4b",
+      "id": "160c95a3-c1d4-44b1-883f-c4a97f2d4c9a",
+      "position": {
+        "x": -171.954422,
+        "y": -1019.37469,
+        "z": -1856.18958
+      },
+      "rotation": {
+        "x": 0.661163747,
+        "y": 0.0,
+        "z": 0.250724077,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.25,
+        "z": 0.25
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5cc19d2a-24b1-4a9f-b382-1c218346721c",
+      "id": "68bf0280-3732-48a8-b99d-b121d1f83727",
+      "position": {
+        "x": -183.52066,
+        "y": -1017.15381,
+        "z": -1845.499
+      },
+      "rotation": {
+        "x": 0.7731106,
+        "y": 0.206022486,
+        "z": 0.5058196,
+        "w": -0.322492182
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5cc19d2a-24b1-4a9f-b382-1c218346721c",
+      "id": "067bf422-0cb3-41ce-944a-a5b659ab07fd",
+      "position": {
+        "x": -186.7435,
+        "y": -1017.09241,
+        "z": -1852.809
+      },
+      "rotation": {
+        "x": 0.7731106,
+        "y": 0.206022486,
+        "z": 0.5058196,
+        "w": -0.322492182
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5cc19d2a-24b1-4a9f-b382-1c218346721c",
+      "id": "eaf899b2-076f-476f-99ba-2fe4d83970e2",
+      "position": {
+        "x": -180.292664,
+        "y": -1017.21533,
+        "z": -1838.17737
+      },
+      "rotation": {
+        "x": 0.7731106,
+        "y": 0.206022486,
+        "z": 0.5058196,
+        "w": -0.322492182
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "44974fcd-c47a-41aa-a279-43eaf234bfa6",
+      "id": "4b677572-597c-4fef-8934-4bf827d5d107",
+      "position": {
+        "x": -192.488358,
+        "y": -1022.31274,
+        "z": -1854.76221
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.25,
+        "y": 1.25,
+        "z": 1.25
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_02",
+      "id": "90cee5e1-2959-403b-919b-a48dbff0e6b3",
+      "position": {
+        "x": -185.991943,
+        "y": -1017.27765,
+        "z": -1887.85791
+      },
+      "rotation": {
+        "x": 0.266876757,
+        "y": 0.146335647,
+        "z": 0.5219877,
+        "w": 0.796800852
+      },
+      "scale": {
+        "x": 0.456961274,
+        "y": 0.4569614,
+        "z": 0.456961274
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellGround",
+      "id": "4874a99e-3667-4f55-982d-43617bf82e3e",
+      "position": {
+        "x": -186.721268,
+        "y": -1010.51855,
+        "z": -1886.24219
+      },
+      "rotation": {
+        "x": 0.212801069,
+        "y": -0.00618480239,
+        "z": 0.6842512,
+        "w": 0.6974796
+      },
+      "scale": {
+        "x": 2.44956422,
+        "y": 2.44956374,
+        "z": 2.4495635
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5284a66b-228e-4605-8ec3-08e18a92e803",
+      "id": "98d17636-b143-4110-9aa5-8473a6985cc7",
+      "position": {
+        "x": -189.763855,
+        "y": -1017.7608,
+        "z": -1904.71814
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "1b85a183-2084-42a6-8d85-7e58dd6864bd",
+      "id": "9fd41d79-161c-43e1-a9d7-1acfa414d031",
+      "position": {
+        "x": -184.767776,
+        "y": -1017.5838,
+        "z": -1911.28418
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5379242,
+        "z": 0.0,
+        "w": 0.842993259
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "1b85a183-2084-42a6-8d85-7e58dd6864bd",
+      "id": "b6f6c5db-c265-4496-a94b-1ad43ed4e663",
+      "position": {
+        "x": -184.546967,
+        "y": -1016.91144,
+        "z": -1911.961
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5379242,
+        "z": 0.0,
+        "w": 0.842993259
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "1b85a183-2084-42a6-8d85-7e58dd6864bd",
+      "id": "30009b05-0586-4da5-8e2b-c1fdc4711c68",
+      "position": {
+        "x": -184.328735,
+        "y": -1016.15222,
+        "z": -1912.96924
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5379242,
+        "z": 0.0,
+        "w": 0.842993259
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "d0fea4da-39f2-47b4-aece-bb12fe7f9410",
+      "id": "75a9ee2e-09fe-437d-bf6c-34a82eef7459",
+      "position": {
+        "x": -188.013718,
+        "y": -1017.235,
+        "z": -1902.28381
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.2061481,
+        "z": 0.0,
+        "w": 0.9785208
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "68c58fba-bc8d-40fc-a137-544af418f953",
+      "id": "5dcd245c-2b61-473a-9e66-7172709ed2c6",
+      "position": {
+        "x": -175.3089,
+        "y": -1011.22504,
+        "z": -1892.65979
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.6250919,
+        "z": 0.0,
+        "w": 0.780551136
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "CellArray-VERYFAR",
+      "id": "b1e77669-7062-4250-828e-9030e68db5db",
+      "position": {
+        "x": -174.704681,
+        "y": -1009.50714,
+        "z": -1892.99316
+      },
+      "rotation": {
+        "x": 0.0976420343,
+        "y": 0.0976420343,
+        "z": 0.7003328,
+        "w": 0.7003328
+      },
+      "scale": {
+        "x": 0.330129385,
+        "y": 0.0643487349,
+        "z": 0.06434874
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CellArray-VERYFAR",
+      "id": "4b046ab5-7828-4e75-b94a-1b0a5176e803",
+      "position": {
+        "x": -174.606476,
+        "y": -1009.50714,
+        "z": -1892.64783
+      },
+      "rotation": {
+        "x": -0.0869445056,
+        "y": -0.0869445056,
+        "z": 0.7017412,
+        "w": 0.7017412
+      },
+      "scale": {
+        "x": 0.330129325,
+        "y": 0.06434874,
+        "z": 0.06434874
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CellArray-VERYFAR",
+      "id": "c88fa94f-385e-4e04-b4a3-049905e495f9",
+      "position": {
+        "x": -174.806091,
+        "y": -1009.50714,
+        "z": -1892.35083
+      },
+      "rotation": {
+        "x": -0.2656059,
+        "y": -0.2656059,
+        "z": 0.655327,
+        "w": 0.655327
+      },
+      "scale": {
+        "x": 0.330129325,
+        "y": 0.06434874,
+        "z": 0.06434874
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "41406e76-4b4c-4072-86f8-f5b8e6523b73",
+      "id": "fa5aa1cf-e9dd-4fb0-8d7a-187fa7da2419",
+      "position": {
+        "x": -155.791031,
+        "y": -1006.25262,
+        "z": -1923.42114
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.203158572,
+        "z": 0.0,
+        "w": 0.9791459
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCellRib_04",
+      "id": "fdbc320c-4e33-4057-a4ae-19321f08a635",
+      "position": {
+        "x": -168.758972,
+        "y": -1008.10345,
+        "z": -1918.9563
+      },
+      "rotation": {
+        "x": -0.0253416244,
+        "y": 0.789684236,
+        "z": -0.0196612347,
+        "w": 0.612674534
+      },
+      "scale": {
+        "x": 0.4865347,
+        "y": 0.5790957,
+        "z": 0.367423117
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "a6b40e83-2e68-4de5-b3ff-617f913731c3",
+      "position": {
+        "x": -168.720459,
+        "y": -993.8881,
+        "z": -1918.58887
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 4.205571,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ca1fcbd0-81c0-457e-902a-8a62f31be7ca",
+      "id": "3aabf06c-d6d4-46ad-a520-a3c26fa46078",
+      "position": {
+        "x": -194.21817,
+        "y": -1017.07886,
+        "z": -1908.947
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.546641648,
+        "z": 0.0,
+        "w": 0.8373667
+      },
+      "scale": {
+        "x": 0.9999999,
+        "y": 1.0,
+        "z": 0.9999999
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Blob_Flat",
+      "id": "abdcc991-eac1-494b-b183-feb77806df6a",
+      "position": {
+        "x": -186.8173,
+        "y": -1025.17114,
+        "z": -1839.53809
+      },
+      "rotation": {
+        "x": 0.316481829,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.9485986
+      },
+      "scale": {
+        "x": 1.9541868,
+        "y": 7.138745,
+        "z": 1.391633
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTeleporterTOGENS",
+      "id": "52736d6b-95a3-4354-a406-d58298e6d0a5",
+      "position": {
+        "x": -142.9035,
+        "y": -1009.43488,
+        "z": -1910.52881
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.923879564,
+        "z": 0.0,
+        "w": 0.382683456
+      },
+      "scale": {
+        "x": 0.553440332,
+        "y": 0.553440332,
+        "z": 0.553440332
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "03809334-e82d-40f5-9ccd-920e753887de",
+      "id": "dbda1ef7-26f7-4c71-a955-2918492cba51",
+      "position": {
+        "x": -150.142029,
+        "y": -1007.21533,
+        "z": -1905.205
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8335975,
+        "z": 0.0,
+        "w": 0.552372456
+      },
+      "scale": {
+        "x": 0.8578937,
+        "y": 1.26282132,
+        "z": 0.009278034
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "8baea884-a556-4281-93f6-bf65f195204a",
+      "id": "3d15eac4-d394-4cac-bf75-b31fd4e34f3b",
+      "position": {
+        "x": -149.346054,
+        "y": -1009.24316,
+        "z": -1904.71179
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "8b5e6a02-533c-44cb-9f34-d2773aa82dc4",
+      "id": "b2d5f3a2-8006-4928-8eeb-164ab4527cac",
+      "position": {
+        "x": -150.0976,
+        "y": -1006.01617,
+        "z": -1904.94226
+      },
+      "rotation": {
+        "x": 0.5930297,
+        "y": -0.385117978,
+        "z": 0.385117978,
+        "w": 0.5930297
+      },
+      "scale": {
+        "x": 0.646015346,
+        "y": 1.0,
+        "z": 0.85
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "92fb421e-a3f6-4b0b-8542-fd4faee4202a",
+      "id": "c2670f5d-b6ec-4cb6-b837-09ef1a2b0e87",
+      "position": {
+        "x": 110.769913,
+        "y": -898.840637,
+        "z": -1834.96912
+      },
+      "rotation": {
+        "x": 0.118953064,
+        "y": 0.0,
+        "z": 0.105293714,
+        "w": 0.987301052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "1.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

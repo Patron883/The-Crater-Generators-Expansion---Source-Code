@@ -1,0 +1,1109 @@
+{
+  "Entities": [
+    {
+      "classId": "CNPPUnit1BiomeVolume",
+      "id": "1669d4f8-3a25-48ea-bc03-b4cec8eb2f6f",
+      "position": {
+        "x": 774.672668,
+        "y": 27.5233841,
+        "z": -1769.7384
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 111.580078,
+        "y": 111.580078,
+        "z": 111.580078
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPUnit2BiomeVolume",
+      "id": "40660790-1957-48f3-a835-533eaff4c89a",
+      "position": {
+        "x": 608.4738,
+        "y": 22.8854332,
+        "z": -1828.14832
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 177.884277,
+        "y": 177.884277,
+        "z": 177.884277
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPUnit3BiomeVolume",
+      "id": "a2b75b11-f2ef-46d1-afe6-8af06a6b1d29",
+      "position": {
+        "x": 338.515778,
+        "y": 23.3381424,
+        "z": -1889.8512
+      },
+      "rotation": {
+        "x": 0.3073052,
+        "y": 0.0,
+        "z": 0.292888045,
+        "w": 0.9054171
+      },
+      "scale": {
+        "x": 119.93792,
+        "y": 119.937912,
+        "z": 119.937912
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPSarcophagusBiomeVolume",
+      "id": "b6bcc6dd-40dc-429d-8673-e2c7d852ee03",
+      "position": {
+        "x": 226.522171,
+        "y": 58.5671463,
+        "z": -1916.664
+      },
+      "rotation": {
+        "x": -0.0491446555,
+        "y": 0.0,
+        "z": 0.0557656,
+        "w": 0.9972337
+      },
+      "scale": {
+        "x": 177.078308,
+        "y": 177.0783,
+        "z": 177.078323
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPColonelBaseBiomeVolume",
+      "id": "f1644d4d-7ece-48d4-9ebc-07162b82bf2b",
+      "position": {
+        "x": -1322.60181,
+        "y": -316.902039,
+        "z": -604.410156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 398.688629,
+        "y": 398.688629,
+        "z": 398.688629
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPConcreteForestBiomeVolume",
+      "id": "4937676a-e1bd-49b7-b016-cefe7fa849a7",
+      "position": {
+        "x": 916.458862,
+        "y": 14.6751223,
+        "z": -1816.30432
+      },
+      "rotation": {
+        "x": 0.6787043,
+        "y": 0.0,
+        "z": 0.198395,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 87.6481857,
+        "y": 87.6481857,
+        "z": 87.6481857
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CNPPBrainBurnerBiomeVolume",
+      "id": "7350dd8e-7b11-43f2-870b-18f344b4cfcf",
+      "position": {
+        "x": 274.359924,
+        "y": 40.2194,
+        "z": -1416.49146
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 438.5192,
+        "y": 438.5192,
+        "z": 438.5192
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "SCLVolume",
+      "id": "6354e55e-165f-4d6f-894d-17a70b482838",
+      "position": {
+        "x": -5.952942,
+        "y": -997.5415,
+        "z": -2032.342
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 683.409058,
+        "y": 683.409058,
+        "z": 683.409058
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "0673a269-a5d0-4609-95e1-e5d7b8b51cf3",
+      "position": {
+        "x": -925.3534,
+        "y": -1186.31738,
+        "z": -1860.513
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 943.9144,
+        "y": 943.9144,
+        "z": 943.9144
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "60c0d2d1-81e5-4d3a-bd24-14c4f9fb0fb2",
+      "position": {
+        "x": -1128.49878,
+        "y": -1276.71143,
+        "z": -1864.33459
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 450.6896,
+        "y": 450.6896,
+        "z": 450.6896
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "f9600f3e-dd5a-4384-8678-34325811f367",
+      "position": {
+        "x": -1414.10742,
+        "y": -1225.14282,
+        "z": -1883.11548
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 229.209183,
+        "y": 229.209183,
+        "z": 229.209183
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsEntranceBiomeVolume",
+      "id": "277b0393-b7fe-4d34-b6de-9da0c726e770",
+      "position": {
+        "x": -1704.7196,
+        "y": -1261.37317,
+        "z": -1953.3053
+      },
+      "rotation": {
+        "x": 0.000836296531,
+        "y": 0.0,
+        "z": 0.000595149351,
+        "w": 0.999999464
+      },
+      "scale": {
+        "x": 134.353638,
+        "y": 134.353668,
+        "z": 134.353668
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "521c8651-d6b1-405f-bf45-99ca043c4a7d",
+      "position": {
+        "x": -1754.21558,
+        "y": -1156.73,
+        "z": -2011.5813
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 162.150421,
+        "y": 162.1504,
+        "z": 162.150421
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsX0LabBiomeVolume",
+      "id": "de18b12e-82de-401f-aa00-b986a25bab28",
+      "position": {
+        "x": -1639.54016,
+        "y": -1137.433,
+        "z": -1878.84851
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 132.786743,
+        "y": 132.786743,
+        "z": 132.786743
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "458a3a53-5711-49bb-9e39-979bd027c5de",
+      "position": {
+        "x": -1413.51367,
+        "y": -1247.1272,
+        "z": -2218.74634
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "16a952b1-9400-40f7-9896-795656df3ef2",
+      "position": {
+        "x": -1414.10742,
+        "y": -1269.87988,
+        "z": -1681.6145
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 229.209183,
+        "y": 229.209183,
+        "z": 229.209183
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "b0addf31-3d5a-4334-9b7e-228f57f8842d",
+      "position": {
+        "x": -1287.66235,
+        "y": -1218.09778,
+        "z": -1719.5415
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 229.209183,
+        "y": 229.209183,
+        "z": 229.209183
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "96c60a40-c5bd-4b04-b8d2-5dca213035f3",
+      "position": {
+        "x": -1361.9574,
+        "y": -1247.1272,
+        "z": -2093.22778
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "cc80c318-3df4-42dc-9ff3-66722f229a24",
+      "position": {
+        "x": -1260.2019,
+        "y": -1247.1272,
+        "z": -2218.74634
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "34a6ca49-3d6a-4f4c-ab64-e68a0d27b3ac",
+      "position": {
+        "x": -1135.72034,
+        "y": -1247.1272,
+        "z": -2218.74634
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "19942a54-69a3-49db-8b50-c40c80612391",
+      "position": {
+        "x": -1181.50293,
+        "y": -1247.1272,
+        "z": -2053.249
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "fb4e6dfc-cedf-4eec-bc44-8e6b1ad7b17f",
+      "position": {
+        "x": -1014.47778,
+        "y": -1247.1272,
+        "z": -2053.249
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "76bfa8e5-16f7-4fe0-a545-312ba3be0e4a",
+      "position": {
+        "x": -862.6718,
+        "y": -1247.1272,
+        "z": -1952.60266
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "2d5a999a-38e6-4153-adfd-f6915e37c346",
+      "position": {
+        "x": -862.6718,
+        "y": -1247.1272,
+        "z": -1771.51428
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "0464538d-b2f2-48b2-be43-81a26ba97463",
+      "position": {
+        "x": -1044.22363,
+        "y": -1247.1272,
+        "z": -1771.51428
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "374021e2-a125-4610-8233-e125c65acbe6",
+      "position": {
+        "x": -1565.61084,
+        "y": -1289.22986,
+        "z": -1913.03845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "18ca2ee2-6d64-43bf-99f0-deeef6a33893",
+      "position": {
+        "x": -1461.92981,
+        "y": -1289.22986,
+        "z": -2045.59778
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "41731356-873d-49f6-879c-8945c10d236f",
+      "position": {
+        "x": -1461.92981,
+        "y": -1289.22986,
+        "z": -1852.591
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "4fdca3a7-6db5-4657-bc5e-2b1d88d3ae46",
+      "position": {
+        "x": -1638.83789,
+        "y": -1289.22986,
+        "z": -1838.44238
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "6cd232be-ab7b-4ddf-88dd-2dfb9a0f4988",
+      "position": {
+        "x": -1671.618,
+        "y": -1106.41248,
+        "z": -2010.77771
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 162.150421,
+        "y": 162.15036,
+        "z": 162.150421
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "5d7971db-a5b6-4d62-9633-068c28b861ed",
+      "position": {
+        "x": -1755.38782,
+        "y": -1127.66321,
+        "z": -1907.26453
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 162.150421,
+        "y": 162.15036,
+        "z": 162.150421
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "b68969f2-37a9-46a9-b9d5-a65152c3eb03",
+      "position": {
+        "x": -1558.93225,
+        "y": -1128.19861,
+        "z": -2000.08594
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 162.150421,
+        "y": 162.15036,
+        "z": 162.150421
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "1c274125-58ad-43b7-9af8-93e087d9ebf9",
+      "position": {
+        "x": -1506.07532,
+        "y": -1124.70093,
+        "z": -1882.52551
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 162.150421,
+        "y": 162.15036,
+        "z": 162.150421
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "84d438d0-7dba-41f4-8a2f-3ab4d1dd897c",
+      "position": {
+        "x": -1533.3324,
+        "y": -1135.17334,
+        "z": -1817.244
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "4ad23d34-25df-48d6-9c5d-7bc813a09eb4",
+      "position": {
+        "x": -1584.86133,
+        "y": -1129.11987,
+        "z": -1806.04944
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "1bd2065a-cafe-4bd4-8a28-bac30c3703df",
+      "position": {
+        "x": -1557.65234,
+        "y": -1134.35547,
+        "z": -1851.41931
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "75d93e61-8c6f-44b0-95d7-2f6f9e7569fc",
+      "position": {
+        "x": -1574.19629,
+        "y": -1128.21863,
+        "z": -1828.88184
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "8d60a5bc-fe62-4a89-9e80-e0a94a53a887",
+      "position": {
+        "x": -1522.864,
+        "y": -1141.64478,
+        "z": -1852.7428
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsHallBiomeVolume",
+      "id": "bd8a7d89-7a06-410a-a1c8-2c7dd63f50f7",
+      "position": {
+        "x": -1568.16919,
+        "y": -1140.3009,
+        "z": -1917.883
+      },
+      "rotation": {
+        "x": 0.663868845,
+        "y": 0.0,
+        "z": -0.150115043,
+        "w": 0.7326279
+      },
+      "scale": {
+        "x": 49.975,
+        "y": 49.9749756,
+        "z": 49.97499
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "41f1b3c2-8dab-4767-8bb1-05b60acaaf5c",
+      "position": {
+        "x": -1355.884,
+        "y": -1126.59619,
+        "z": -1892.99951
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "KalliesSCLGeneratorsVolume-VERYFAR",
+      "id": "a347d84c-743b-4e8c-a92b-1905ef2a7fab",
+      "position": {
+        "x": -1499.50623,
+        "y": -1228.93359,
+        "z": -1919.58386
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 277.643829,
+        "y": 277.643829,
+        "z": 277.643829
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsX7LabBiomeVolume",
+      "id": "9fcc80ac-43c3-4e6c-8245-ba836d866734",
+      "position": {
+        "x": -1606.61511,
+        "y": 38.1424866,
+        "z": -1937.46448
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 212.019974,
+        "y": 212.019974,
+        "z": 212.019974
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsToSCLPortalBiomeVolume",
+      "id": "03af846c-5c50-4792-a22a-b0771c618173",
+      "position": {
+        "x": -1577.01477,
+        "y": 839.2939,
+        "z": -1819.97546
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.0,
+        "z": 0.50000006,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 22.3027477,
+        "y": 22.3027477,
+        "z": 22.3027477
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CloseToTheTopGeneratorsBiomeVolume",
+      "id": "5b33ea80-4edd-4544-9d5e-f96ae0afad1f",
+      "position": {
+        "x": -1611.99451,
+        "y": 818.554565,
+        "z": -1904.15735
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.08715573,
+        "w": 0.9961947
+      },
+      "scale": {
+        "x": 69.11953,
+        "y": 69.11953,
+        "z": 69.1195145
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "be8a26f0-0513-4653-9cca-f2be6f2d7275",
+      "position": {
+        "x": -1636.96533,
+        "y": 972.4147,
+        "z": -1794.60767
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 214.8922,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "334c901a-6e3c-4bab-81b2-95880b20bafa",
+      "position": {
+        "x": -1707.81128,
+        "y": 977.6688,
+        "z": -1941.86462
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 227.7105,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "1b26904c-9504-41a9-aa21-2ed1a2e58867",
+      "position": {
+        "x": -1565.66724,
+        "y": 982.678345,
+        "z": -1982.252
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 227.686417,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "c18917bd-4fda-4eb3-8287-7dd1a55f38ae",
+      "position": {
+        "x": -1526.08057,
+        "y": 975.471741,
+        "z": -1837.54834
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 217.827316,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "2d27f9a2-469d-43a6-ade7-45c398112ccd",
+      "position": {
+        "x": -1898.59924,
+        "y": 1044.27869,
+        "z": -1788.72266
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 227.1947,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "GeneratorsTopBiomeVolume",
+      "id": "0e447eeb-a962-47d3-8b97-a88a91fc97da",
+      "position": {
+        "x": -1724.32471,
+        "y": 1022.66754,
+        "z": -1824.50513
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 234.659531,
+        "y": 227.1947,
+        "z": 234.659531
+      },
+      "cellLevel": 3,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

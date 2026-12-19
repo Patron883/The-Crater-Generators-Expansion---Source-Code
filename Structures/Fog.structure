@@ -1,0 +1,251 @@
+{
+  "Entities": [
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "06245ad1-e46a-4803-a3b0-b4a303ff87e0",
+      "position": {
+        "x": -1572.61438,
+        "y": -1134.18054,
+        "z": -1876.132
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "8f82a0a1-eb31-412b-9160-2cc21a271fa3",
+      "position": {
+        "x": -1548.623,
+        "y": -1140.645,
+        "z": -1872.37073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "3d2512b2-8588-433e-83b3-204064cfd0ad",
+      "position": {
+        "x": -1522.23145,
+        "y": -1132.84143,
+        "z": -1872.37073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "35f32234-3ea0-45d9-a5e4-5f68dd95a4db",
+      "position": {
+        "x": -1541.2998,
+        "y": -1138.37292,
+        "z": -1868.32837
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "cc3352cb-821c-4b33-89d4-209897b6c5fb",
+      "position": {
+        "x": -1561.10962,
+        "y": -1139.13074,
+        "z": -1870.8479
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "e3ee870a-2ae8-46ba-a359-069cb7efd811",
+      "position": {
+        "x": -1582.04858,
+        "y": -1110.33728,
+        "z": -1876.132
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "3e723b27-f133-4f9e-9cd0-410d5e1b8b8e",
+      "position": {
+        "x": -1512.65051,
+        "y": -1107.67273,
+        "z": -1872.37073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "LimanskFog-VERYFAR",
+      "id": "72b784ce-0bb3-4289-9c68-b12005b74512",
+      "position": {
+        "x": -1533.25134,
+        "y": -1135.76184,
+        "z": -1867.27515
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.131021023,
+        "y": 0.131021023,
+        "z": 0.131021023
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "UnknownRoomBiomeVolume",
+      "id": "5a46b2ad-01ff-4022-8dfb-83e00fc54a8a",
+      "position": {
+        "x": -1793.88892,
+        "y": -1163.35413,
+        "z": -2050.24756
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 46.21766,
+        "y": 46.21766,
+        "z": 46.21766
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "CubeSmoothMetal2-VERYFAR",
+      "id": "fd651b6e-7656-404e-823b-e13248727ae6",
+      "position": {
+        "x": -1601.65137,
+        "y": -1090.5741,
+        "z": -2044.29077
+      },
+      "rotation": {
+        "x": -0.0539058633,
+        "y": -0.141703561,
+        "z": -0.16171585,
+        "w": 0.975121737
+      },
+      "scale": {
+        "x": 2.31989264,
+        "y": 0.134073436,
+        "z": 2.98920631
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "WrongPortalMazeTeleport3BiomeVolume",
+      "id": "c6420f3a-b44f-4f67-83b4-81c5736c7ab3",
+      "position": {
+        "x": 222.107376,
+        "y": 1755.99487,
+        "z": -923.276367
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 229.219635,
+        "y": 229.219635,
+        "z": 229.219635
+      },
+      "cellLevel": 3,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

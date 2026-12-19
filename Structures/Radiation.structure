@@ -1,0 +1,97 @@
+{
+  "Entities": [
+    {
+      "classId": "SarcophagusRadiation",
+      "id": "287c1ea3-7ec2-40cb-8697-433b0e1a740f",
+      "position": {
+        "x": 225.779556,
+        "y": 62.3810654,
+        "z": -1955.756
+      },
+      "rotation": {
+        "x": -0.104005881,
+        "y": 0.0,
+        "z": -0.03039321,
+        "w": 0.9941122
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "DeadlyRadiationTrigger20",
+      "id": "513a75dc-0c26-4684-9c11-2c4beb66d9ee",
+      "position": {
+        "x": 229.901245,
+        "y": 41.58797,
+        "z": -1916.4137
+      },
+      "rotation": {
+        "x": -0.04977214,
+        "y": 0.0,
+        "z": 0.176948056,
+        "w": 0.9829609
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "RadiationTrigger300",
+      "id": "4280f989-789a-4d0a-abbf-b5f2ff56d2cf",
+      "position": {
+        "x": 236.5743,
+        "y": 63.906868,
+        "z": -1940.30273
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "RadiationTrigger50",
+      "id": "38a3366d-ca8e-450d-bbed-c8764822f2e3",
+      "position": {
+        "x": -1561.02539,
+        "y": -1140.87024,
+        "z": -1902.82385
+      },
+      "rotation": {
+        "x": -0.129889145,
+        "y": 0.0,
+        "z": -0.391023964,
+        "w": 0.911169052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "Entities": [
+    {
+      "classId": "Kallies_SingleCell_Tentacle_2",
+      "id": "7a44d1b5-7fec-4995-b1b1-1959dc378403",
+      "position": {
+        "x": 8.021878,
+        "y": -1037.57068,
+        "z": -1898.95239
+      },
+      "rotation": {
+        "x": 0.0427691,
+        "y": 0.0,
+        "z": -0.0281773061,
+        "w": 0.998687565
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Tentacle_1",
+      "id": "da455bb0-4ce1-422a-b391-4ad42fc1f248",
+      "position": {
+        "x": -105.934906,
+        "y": -1039.12012,
+        "z": -1912.40576
+      },
+      "rotation": {
+        "x": 0.02663823,
+        "y": 0.0,
+        "z": -0.0225155409,
+        "w": 0.999391556
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Tentacle_2",
+      "id": "6a4f4516-12f4-4410-bb48-63d811e1d020",
+      "position": {
+        "x": -72.8497,
+        "y": -1039.16345,
+        "z": -2023.55688
+      },
+      "rotation": {
+        "x": 0.02663823,
+        "y": 0.0,
+        "z": -0.0225155409,
+        "w": 0.999391556
+      },
+      "scale": {
+        "x": 5.50207,
+        "y": 5.50207,
+        "z": 5.50207
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Tentacle_1",
+      "id": "6cfaae79-d15b-4672-8514-d9c18b7d9b15",
+      "position": {
+        "x": 31.0975456,
+        "y": -1039.49,
+        "z": -2033.35864
+      },
+      "rotation": {
+        "x": 0.02663823,
+        "y": 0.0,
+        "z": -0.0225155409,
+        "w": 0.999391556
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Tentacle_1",
+      "id": "c4dbd93f-7577-424e-bd76-6ac2b687a789",
+      "position": {
+        "x": 7.920583,
+        "y": -1035.94067,
+        "z": -1955.01025
+      },
+      "rotation": {
+        "x": 0.0427691,
+        "y": 0.0,
+        "z": -0.0281773061,
+        "w": 0.998687565
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "Kallies_SingleCell_Tentacle_2",
+      "id": "d5f68ff6-7a65-4c07-ab1e-fe2f25f9d5f9",
+      "position": {
+        "x": -27.0890388,
+        "y": -1036.47461,
+        "z": -2143.78516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "SCLKalliesTentacle2-GLOBAL",
+      "id": "d99fef7b-9641-4fee-af1a-e88723596c58",
+      "position": {
+        "x": -1099.63464,
+        "y": -1298.6532,
+        "z": -1920.999
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 10.1829672,
+        "y": 18.23088,
+        "z": 11.7663975
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SCLKalliesRib4-VERYFAR",
+      "id": "6ad657e1-ca72-4065-b5fe-b3739a4dfdf9",
+      "position": {
+        "x": -1353.74451,
+        "y": -1265.94763,
+        "z": -1731.01428
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.6431098,
+        "z": 0.0,
+        "w": 0.765773952
+      },
+      "scale": {
+        "x": 4.494993,
+        "y": 4.494993,
+        "z": 4.494993
+      },
+      "cellLevel": 3,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}
