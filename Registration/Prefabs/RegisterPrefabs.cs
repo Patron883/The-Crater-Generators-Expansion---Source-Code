@@ -4129,6 +4129,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("OldSarcophagusFINALE"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab3.Info.ClassID, customPrefab3.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -4868,6 +4869,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RockPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -4879,6 +4881,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SnowPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -4895,6 +4898,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("GrassPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -4906,6 +4910,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("DirtPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Near);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -4917,6 +4922,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SandPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Far);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 310f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -4935,6 +4941,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform1"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -4951,6 +4958,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform2"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -4967,6 +4975,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform3"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -4983,6 +4992,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("BlackPlatform0"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.VeryFar);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -5000,6 +5010,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RockPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 400f;
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
@@ -5013,6 +5024,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SnowPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 100f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5031,6 +5043,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("GrassPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 400f;
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
@@ -5044,6 +5057,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("DirtPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 100f;
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
@@ -5057,6 +5071,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SandPlatform"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 1310f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5075,6 +5090,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform1"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 500f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5093,6 +5109,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform2"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 500f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5111,6 +5128,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshPlatform3"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 500f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5129,6 +5147,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("BlackPlatform0"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -5148,6 +5167,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RockBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5159,6 +5179,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SandBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5170,6 +5191,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SnowBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5181,6 +5203,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("DirtBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5192,6 +5215,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("GrassBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5203,6 +5227,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock1"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5214,6 +5239,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock2"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5225,6 +5251,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock3"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5345,6 +5372,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("ConcreteBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 200f;
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
@@ -5417,6 +5445,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MetalWallThingsBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -5432,6 +5461,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonSand"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5442,6 +5472,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonRock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5452,6 +5483,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonDust"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5525,6 +5557,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RustyMetalBlock4"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Global);
+        gameObject.AddComponent<KeepTextureScale>();
         var lod = gameObject.AddComponent<LoadWhenGetCloser>();
         lod.renderDistance = 2100f;
         var colliders = gameObject.GetComponentsInChildren<Collider>();
@@ -5561,6 +5594,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RockBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5572,6 +5606,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SandBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Far);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5583,6 +5618,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("SnowBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Near);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5594,6 +5630,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("DirtBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Near);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5605,6 +5642,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("GrassBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5616,6 +5654,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock1"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5627,6 +5666,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock2"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5638,6 +5678,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("AshBlock3"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5754,6 +5795,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("ConcreteBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5764,6 +5806,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
             {
                 GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("ConcreteBlock"));
                 PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.VeryFar);
+                gameObject.AddComponent<KeepTextureScale>();
                 MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
                 return gameObject;
             });
@@ -5834,6 +5877,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MetalWallThingsBlock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Far);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
@@ -5849,6 +5893,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonSand"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5859,6 +5904,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonRock"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5869,6 +5915,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("MoonDust"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Medium);
+        gameObject.AddComponent<KeepTextureScale>();
         MaterialUtils.ApplySNShaders(gameObject, 4f, 1f, 1f, Array.Empty<MaterialModifier>());
         return gameObject;
     });
@@ -5946,6 +5993,7 @@ namespace CraterGeneratorsMod.Registration.Prefabs
     {
         GameObject gameObject = UnityEngine.Object.Instantiate<GameObject>(Plugin.AssetBundle.LoadAsset<GameObject>("RustyMetalBlock4"));
         PrefabUtils.AddBasicComponents(gameObject, customPrefab.Info.ClassID, customPrefab.Info.TechType, LargeWorldEntity.CellLevel.Far);
+        gameObject.AddComponent<KeepTextureScale>();
         var colliders = gameObject.GetComponentsInChildren<Collider>();
         foreach (var collider in colliders)
         {
